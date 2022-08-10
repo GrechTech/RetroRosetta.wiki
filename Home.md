@@ -133,4 +133,4 @@ Note only official PS3 controllers are supported.
         6. Open a shell terminal and set the master PS3 address to BlueRetro MAC address
        
 #### Reconnect
-> 1. Press PS button to reconnect to the RetroRosetta unit.
+    1. Press PS button to reconnect to the RetroRosetta unit.
