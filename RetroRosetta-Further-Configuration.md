@@ -98,14 +98,14 @@ See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX
 ### Multitap Config
 ** PS2 Multitap is not supported **
 
-None: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
-BlueRetro will emulate the device selected in output config #2 on PSX/PS2 port 2.  
-Slot 1: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 as configured in output config #1-4.  
-BlueRetro will emulate the device selected in output config #5 on PSX/PS2 port 2.  
-Slot 2: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
-BlueRetro will emulate a PSX Multitap with 4 devices on port 2 as configured in output config #2-5.  
-Dual: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 & 2 (Total 8 devices) as configured in output config #1-8.  
-Alt: NA  
+* None: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
+ BlueRetro will emulate the device selected in output config #2 on PSX/PS2 port 2.  
+* Slot 1: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 as configured in output config #1-4.  
+ BlueRetro will emulate the device selected in output config #5 on PSX/PS2 port 2.  
+* Slot 2: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
+ BlueRetro will emulate a PSX Multitap with 4 devices on port 2 as configured in output config #2-5.  
+* Dual: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 & 2 (Total 8 devices) as configured in output config #1-8.  
+* Alt: NA  
 ### Output Config
 #### Mode
 * GamePad: BlueRetro will emulate a DualShock 2 controller.
