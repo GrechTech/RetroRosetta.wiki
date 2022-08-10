@@ -1,5 +1,5 @@
-Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)
-[PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)
+Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
+[PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)  
 
 # Quick Start
 1. Create and connect your cables to the [RetroRosetta unit by following the guide for your system](https://github.com/GrechTech/RetroRosetta/wiki/Cable-Guides)
