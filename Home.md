@@ -17,7 +17,7 @@
 ### Reconnect
 Simply press the PS button to reconnect to the RetroRosetta unit.
 
-Xbox One S, Series X|S & Adaptive controller
+##Xbox One S, Series X|S & Adaptive controller
 Setup
 As of v1.2.1 the minimum required Xbox firmware for the controllers are:
 Xbox One S: 4.8.1923.0
@@ -30,7 +30,7 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
 ### Reconnect
 Simply hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
 
-Switch Pro & Joycon
+##Switch Pro & Joycon
 ### First pairing
     1. Press and hold the sync button until the LEDs moves in a left/right pattern.
     2. LEDs will stop the pattern on the controller once pairing is complete.
@@ -38,7 +38,7 @@ Switch Pro & Joycon
 Simply press any button twice on controller and it will reconnect to the RetroRosetta unit.
 
 
-Wii & WiiU Pro
+##Wii & WiiU Pro
 ### Setup
 1+2 pairing is not supported.
 ### First pairing
@@ -46,7 +46,7 @@ Wii & WiiU Pro
     2. The LEDs on the controller will stop blinking once pairing is complete.
 ### Reconnect
 Simply press any button on the controller and it will reconnect to the RetroRosetta unit.
-8bitdo
+##8bitdo
 
 ### Setup
 As of v1.2.1 the minimum required 8bitdo firmware for their controllers is:
@@ -60,7 +60,7 @@ Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accesso
 ### Reconnect
 Simply press Start on the controller and it will reconnect to the RetroRosetta unit.
 
-Retro-Bit
+##Retro-Bit
 ### First pairing
     1. Power up Retro-Bit controller in Xinput mode (Home + X) (Only Xinput mode supported)
     2. If done properly 2 LEDs will flash.
@@ -69,7 +69,7 @@ Retro-Bit
 Simply press Home on the controller and it will reconnect to the RetroRosetta unit.
 
 
-PS3
+##PS3
 ### Setup
 Note only official PS3 controllers are supported.
 ### First pairing
