@@ -14,7 +14,6 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 * Pulsing: Bluetooth inquiry mode enabled (new pairing).
 * Off: No error and Bluetooth inquiry mode disabled.
 
-***
 
 ### NOTE: Further options require the use of a Desktop or Android version of the Chrome web browser
 
