@@ -1,4 +1,11 @@
 Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
+
+# LED status
+* Solid: An error occurred, try a power cycle.
+* Pulsing: Bluetooth inquiry mode enabled (new pairing).
+* Off: No error and Bluetooth inquiry mode disabled.
+
+
 # System macro
 Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for specific buttons.
 
@@ -7,12 +14,6 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 * Toggle Pairing mode on/off: Main Left Trigger + Main Right Trigger + Middle Left (Start) + Face Right  
 * Factory Reset: Main Left Trigger + Main Right Trigger + Middle Left (Start) + Face Up + D-pad Up  
 * Deep Sleep: Main Left Trigger + Main Right Trigger + Middle Left (Start) + Face Up + D-pad Down  
-
-
-# LED status
-* Solid: An error occurred, try a power cycle.
-* Pulsing: Bluetooth inquiry mode enabled (new pairing).
-* Off: No error and Bluetooth inquiry mode disabled.
 
 
 ### NOTE: Further options require the use of a Desktop or Android version of the Chrome web browser
