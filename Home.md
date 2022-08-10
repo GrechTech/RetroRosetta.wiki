@@ -12,7 +12,12 @@
 
 ***
 
+***
+
 ## Pairing
+
+***
+
 ## PS4 & PS5
 ### First pairing
     1. Press and hold the Share & PS buttons simultaneously until the LED blinks white.
@@ -20,6 +25,8 @@
 ### Reconnect
 Simply press the PS button to reconnect to the RetroRosetta unit.
 
+
+***
 
 ## Xbox One S, Series X|S & Adaptive controller
 ### Setup
@@ -36,6 +43,8 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
 Simply hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
 
 
+***
+
 ## Switch Pro & Joycon
 ### First pairing
     1. Press and hold the sync button until the LEDs moves in a left/right pattern.
@@ -46,6 +55,8 @@ Simply press any button twice on controller and it will reconnect to the RetroRo
 
 
 
+***
+
 ## Wii & WiiU Pro
 ### Setup
 1+2 pairing is not supported.
@@ -55,6 +66,8 @@ Simply press any button twice on controller and it will reconnect to the RetroRo
 ### Reconnect
 Simply press any button on the controller and it will reconnect to the RetroRosetta unit.
 
+
+***
 
 ## 8bitdo
 ### Setup
@@ -70,6 +83,8 @@ Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accesso
 Simply press Start on the controller and it will reconnect to the RetroRosetta unit.
 
 
+***
+
 ## Retro-Bit
 ### First pairing
     1. Power up Retro-Bit controller in Xinput mode (Home + X) (Only Xinput mode supported)
@@ -78,6 +93,8 @@ Simply press Start on the controller and it will reconnect to the RetroRosetta u
 ### Reconnect
 Simply press Home on the controller and it will reconnect to the RetroRosetta unit.
 
+
+***
 
 ##PS3
 ### Setup
