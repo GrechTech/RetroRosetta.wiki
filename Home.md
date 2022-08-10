@@ -23,7 +23,7 @@
     1. Press and hold the Share & PS buttons simultaneously until the LED blinks white.
     2. The colour on the controller will change once the pairing is complete.
 #### Reconnect
-1. Press the PS button to reconnect to the RetroRosetta unit.
+    Press the PS button to reconnect to the RetroRosetta unit.
 
 
 ***
@@ -40,7 +40,7 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
     1. Power on the controller via the Xbox button and then hold the black sync button until the logo blinks.
     2. The logo on the controller will stop blinking once pairing is complete.
 #### Reconnect
-1. Hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
+    Hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
@@ -50,7 +50,7 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
     1. Press and hold the sync button until the LEDs moves in a left/right pattern.
     2. LEDs will stop the pattern on the controller once pairing is complete.
 #### Reconnect
-1. Press any button twice on controller and it will reconnect to the RetroRosetta unit.
+    Press any button twice on controller and it will reconnect to the RetroRosetta unit.
 
 
 
@@ -64,7 +64,7 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
     1. Press red Sync button
     2. The LEDs on the controller will stop blinking once pairing is complete.
 #### Reconnect
-1. Press any button on the controller and it will reconnect to the RetroRosetta unit.
+    Press any button on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
@@ -80,7 +80,7 @@ Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accesso
     2. Press and hold the sync button until the LEDs flashes.
     3. The LEDs will stop their pattern on the controller once pairing is complete.
 #### Reconnect
-1. Press Start on the controller and it will reconnect to the RetroRosetta unit.
+    Press Start on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
@@ -91,7 +91,7 @@ Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accesso
     2. If done properly 2 LEDs will flash.
     3. The LEDs will stop flashing on controller once pairing is complete and the rumble will trigger.
 #### Reconnect
-1. Press Home on the controller and it will reconnect to the RetroRosetta unit.
+    Press Home on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
@@ -133,4 +133,4 @@ Note only official PS3 controllers are supported.
         6. Open a shell terminal and set the master PS3 address to BlueRetro MAC address
        
 #### Reconnect
-    1. Press PS button to reconnect to the RetroRosetta unit.
+    Press PS button to reconnect to the RetroRosetta unit.
