@@ -24,5 +24,5 @@ Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretr
 # Update firmware
 1. Download the latest firmware from [BlueRetro](https://darthcloud.itch.io/blueretro/purchase)
 2. Go to https://blueretro.io/ota.html and connect to your BlueRetro adapter (make sure it's powered on with no controller connected).
-3. Select the BlueRetro*.bin you want then click Update Firmware button.
+3. Select the BlueRetro*.bin you want then click Update Firmware button.  
 **Via PC Chrome the update should take around 5 minutes, with Android Chrome it will take around 45 minutes.**
