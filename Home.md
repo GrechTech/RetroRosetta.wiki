@@ -18,17 +18,12 @@
 Simply press the PS button to reconnect to the RetroRosetta unit.
 
 
-
-
 ## Xbox One S, Series X|S & Adaptive controller
 ### Setup
-As of v1.2.1 the minimum required Xbox firmware for the controllers are:
-
-Xbox One S: 4.8.1923.0
-
-Adaptive: 4.5.1680.0
-
-Series X|S: 5.9.2709.0
+As of v1.2.1 the minimum required Xbox firmware for the controllers are:  
+Xbox One S: 4.8.1923.0  
+Adaptive: 4.5.1680.0  
+Series X|S: 5.9.2709.0  
 
 Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xbox-accessories/9nblggh30xj3).
 ### First pairing
@@ -36,8 +31,6 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
     2. The logo on the controller will stop blinking once pairing is complete.
 ### Reconnect
 Simply hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
-
-
 
 
 ## Switch Pro & Joycon
@@ -60,13 +53,11 @@ Simply press any button twice on controller and it will reconnect to the RetroRo
 Simply press any button on the controller and it will reconnect to the RetroRosetta unit.
 
 
-
-
 ## 8bitdo
 ### Setup
-As of v1.2.1 the minimum required 8bitdo firmware for their controllers is:
-SF30: v1.37
-Gbros adapter: v2.25
+As of v1.2.1 the minimum required 8bitdo firmware for their controllers is:  
+SF30: v1.37  
+Gbros adapter: v2.25  
 Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accessories/9nblggh30xj3).
 ### First pairing
     1. Power up the 8bitdo controller in Xinput mode (Start + X or set switch to X) (Only Xinput mode is supported)
@@ -76,8 +67,6 @@ Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accesso
 Simply press Start on the controller and it will reconnect to the RetroRosetta unit.
 
 
-
-
 ## Retro-Bit
 ### First pairing
     1. Power up Retro-Bit controller in Xinput mode (Home + X) (Only Xinput mode supported)
@@ -85,8 +74,6 @@ Simply press Start on the controller and it will reconnect to the RetroRosetta u
     3. The LEDs will stop flashing on controller once pairing is complete and the rumble will trigger.
 ### Reconnect
 Simply press Home on the controller and it will reconnect to the RetroRosetta unit.
-
-
 
 
 ##PS3
