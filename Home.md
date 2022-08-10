@@ -21,7 +21,7 @@ Simply press the PS button to reconnect to the RetroRosetta unit.
 
 
 ## Xbox One S, Series X|S & Adaptive controller
-Setup
+### Setup
 As of v1.2.1 the minimum required Xbox firmware for the controllers are:
 
 Xbox One S: 4.8.1923.0
