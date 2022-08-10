@@ -36,7 +36,3 @@
 
 # Others
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
-
-# Advanced
-For further information regarding specific system setups see here: [BlueRetro System Manual](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-System-Specific-User-Manual)
-
