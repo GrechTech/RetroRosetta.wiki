@@ -1,7 +1,4 @@
 # RetroRosetta Manual
-
-***
-
 ## Quick Start
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)
 
