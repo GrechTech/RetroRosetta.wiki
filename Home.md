@@ -46,8 +46,8 @@ Simply press any button twice on controller and it will reconnect to the RetroRo
     2. The LEDs on the controller will stop blinking once pairing is complete.
 ### Reconnect
 Simply press any button on the controller and it will reconnect to the RetroRosetta unit.
-##8bitdo
 
+## 8bitdo
 ### Setup
 As of v1.2.1 the minimum required 8bitdo firmware for their controllers is:
 SF30: v1.37
