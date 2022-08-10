@@ -14,8 +14,6 @@
 
 ## Pairing
 
-***
-
 ### PS4 & PS5
 #### First pairing
     1. Press and hold the Share & PS buttons simultaneously until the LED blinks white.
