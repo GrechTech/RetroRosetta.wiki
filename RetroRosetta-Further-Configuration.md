@@ -1,3 +1,4 @@
+Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
 # System macro
 Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for specific buttons.
 
