@@ -34,7 +34,7 @@
 ## 4 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%204%20Player%20Cable%20Setup%20Guide.pdf)
 
-# Others (Advanced)
+# Others
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
 
 # Advanced
