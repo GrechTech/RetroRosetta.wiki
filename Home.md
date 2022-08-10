@@ -1,1 +1,6 @@
+To get started with your RetroRosetta unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
+
 If your unit is not pre-assembled, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
+
+For advanced use including detailed configuration of the emulated controller type, custom mappings, updating the BlueRetro firmware, ect, see here:
+[BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki)
