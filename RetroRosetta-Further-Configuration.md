@@ -15,7 +15,7 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 
 ***
 
-NOTE: Further options require the use of a Desktop or Android version of the Chrome web browser
+### NOTE: Further options require the use of a Desktop or Android version of the Chrome web browser
 
 # Web config
 Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretro.io/ to configure the adapter.
