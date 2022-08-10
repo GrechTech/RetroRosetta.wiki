@@ -9,7 +9,7 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 * Deep Sleep: Main Left Trigger + Main Right Trigger + Middle Left (Start) + Face Up + D-pad Down  
 
 
-# LED usage (IO17)
+# LED status
 * Solid: An error occurred, try power cycle, check serial logs for detail.
 * Pulsing: Bluetooth inquiry mode enable (new pairing).
 * Off: No error and Bluetooth inquiry mode disabled.
