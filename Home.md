@@ -8,8 +8,9 @@
     3. Turn on your console, the power LED on the RetroRosetta unit should light up, and the status LED should flash
     4. Put your controller into pairing mode, for tips follow the pairing guide for your controller below.
 
-## Pairing
+***
 
+## Pairing
 ## PS4 & PS5
 ### First pairing
     1. Press and hold the Share & PS buttons simultaneously until the LED blinks white.
