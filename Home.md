@@ -1,0 +1,1 @@
+If your unit is not pre-assembled, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
