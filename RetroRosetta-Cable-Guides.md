@@ -1,7 +1,7 @@
 # Sony PS1/PS2
-## Single Port (Emulates one controller or multitap)
+## Single Port (Emulates one controller or PS1 multitap)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%201%20Player%20Cable%20Setup%20Guide.pdf)
-## Dual Port (Emulates two controllers or multitaps)
+## Dual Port (Emulates two controllers or PS1 multitaps)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%202-4%20Player%20Cable%20Setup%20Guide.pdf)
 
 # Nintendo 64
