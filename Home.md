@@ -2,6 +2,7 @@
 
 ## Quick Start
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)
+
     1. Create and/or connect your cables to the RetroRosetta unit by following the appropriate guide for your desired console and number of controller connections.
     2. Make sure your intended console is turned off, and then connect all the controller cables to the consoles
     3. Turn on your console, the power LED on the RetroRosetta unit should light up solid, and the status LED should begin to flash
