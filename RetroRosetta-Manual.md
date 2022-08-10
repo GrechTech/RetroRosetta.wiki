@@ -15,8 +15,8 @@ Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)
 	* Short press (outside BT inquiry mode): Disconnect all Bluetooth devices from the adapter.
 	* Short press (BT inquiry mode): Cancel Bluetooth inquiry mode (new pairing).
 	* 3 sec hold: Enable Bluetooth inquiry mode (new pairing).
-	* 10 sec hold: Factory reset BlueRetro to default configuration and clear BT pairing keys.
-* EN (Right Button): Reboot BlueRetro.
+	* 10 sec hold: Factory reset the RetroRosetta unit to default configuration and clear BT pairing keys.
+* EN (Right Button): Reboot the RetroRosetta unit.
 
 ***
 
