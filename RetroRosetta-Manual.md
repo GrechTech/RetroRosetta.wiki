@@ -8,7 +8,7 @@
 
 ***
 
-Button Quick Guide
+# Button Quick Guide
 * BOOT (Left Button):
 	* Short press (outside BT inquiry mode): Disconnect all Bluetooth devices from the adapter.
 	* Short press (BT inquiry mode): Cancel Bluetooth inquiry mode (new pairing).
