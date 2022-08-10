@@ -1,5 +1,4 @@
-# RetroRosetta Manual
-## Quick Start
+# Quick Start
 [Quick Start PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)
 
 1. [Create and connect your cables to the RetroRosetta unit by following the guide for your system](https://github.com/GrechTech/RetroRosetta/wiki/Cable-Guides)
@@ -9,40 +8,40 @@
 
 ***
 
-## Pairing
+# Pairing
 
-### PS4 & PS5
-#### First pairing
+## PS4 & PS5
+### First pairing
     1. Press and hold the Share & PS buttons simultaneously until the LED blinks white.
     2. The colour on the controller will change once the pairing is complete.
-#### Reconnect
+### Reconnect
     Press the PS button to reconnect to the RetroRosetta unit.
 
 
 ***
 
-### Xbox One S, Series X|S & Adaptive controller
-#### Setup
+## Xbox One S, Series X|S & Adaptive controller
+### Setup
 As of v1.2.1 the minimum required Xbox firmware for the controllers are:  
 Xbox One S: 4.8.1923.0  
 Adaptive: 4.5.1680.0  
 Series X|S: 5.9.2709.0  
 
 Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xbox-accessories/9nblggh30xj3).
-#### First pairing
+### First pairing
     1. Power on the controller via the Xbox button and then hold the black sync button until the logo blinks.
     2. The logo on the controller will stop blinking once pairing is complete.
-#### Reconnect
+### Reconnect
     Hold the Xbox button for a small moment to power on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
 
-### Switch Pro & Joycon
-#### First pairing
+## Switch Pro & Joycon
+### First pairing
     1. Press and hold the sync button until the LEDs moves in a left/right pattern.
     2. LEDs will stop the pattern on the controller once pairing is complete.
-#### Reconnect
+### Reconnect
     Press any button twice on controller and it will reconnect to the RetroRosetta unit.
 
 
@@ -50,50 +49,50 @@ Update via the [Xbox accessories Win10 app](https://www.microsoft.com/en-us/p/xb
 
 ***
 
-### Wii & WiiU Pro
-#### Setup
+## Wii & WiiU Pro
+### Setup
 1+2 pairing is not supported.
-#### First pairing
+### First pairing
     1. Press red Sync button
     2. The LEDs on the controller will stop blinking once pairing is complete.
-#### Reconnect
+### Reconnect
     Press any button on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
 
-### 8bitdo
-#### Setup
+## 8bitdo
+### Setup
 As of v1.2.1 the minimum required 8bitdo firmware for their controllers is:  
 SF30: v1.37  
 Gbros adapter: v2.25  
 Update via the [8bitdo Win10 app](https://www.microsoft.com/en-us/p/xbox-accessories/9nblggh30xj3).
-#### First pairing
+### First pairing
     1. Power up the 8bitdo controller in Xinput mode (Start + X or set switch to X) (Only Xinput mode is supported)
     2. Press and hold the sync button until the LEDs flashes.
     3. The LEDs will stop their pattern on the controller once pairing is complete.
-#### Reconnect
+### Reconnect
     Press Start on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
 
-### Retro-Bit
-#### First pairing
+## Retro-Bit
+### First pairing
     1. Power up Retro-Bit controller in Xinput mode (Home + X) (Only Xinput mode supported)
     2. If done properly 2 LEDs will flash.
     3. The LEDs will stop flashing on controller once pairing is complete and the rumble will trigger.
-#### Reconnect
+### Reconnect
     Press Home on the controller and it will reconnect to the RetroRosetta unit.
 
 
 ***
 
-### PS3
-#### Setup
+## PS3
+### Setup
 Note only official PS3 controllers are supported.
-#### First pairing
-##### Windows
+### First pairing
+#### Windows
     1. Download and install the [Sixaxis Pair Tool](http://www.mediafire.com/file/imhhi7j45j2xy8v/SixaxisPairToolSetup-0.3.1.exe/file)
     2. Determine the BlueRetro MAC address
         a) Open https://blueretro.io/ in a chrome web browser (desktop/android)
@@ -108,7 +107,7 @@ Note only official PS3 controllers are supported.
     5. Click update, once done disconnect the controller from PC.
     6. Boot up the RetroRosetta unit and press the PS button, the controller should connect.
 
-##### OSX
+#### OSX
     1. Install prerequisites (macOS)
         1. Install Homebrew https://brew.sh/
         2. Install required libs & packages
@@ -125,5 +124,5 @@ Note only official PS3 controllers are supported.
            
         6. Open a shell terminal and set the master PS3 address to BlueRetro MAC address
        
-#### Reconnect
+### Reconnect
     Press PS button to reconnect to the RetroRosetta unit.
