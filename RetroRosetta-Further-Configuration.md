@@ -28,6 +28,8 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretro.io/ to configure the adapter.
 **The config mode is only available if no controller is connected. Supported only in Desktop or Android Chrome**
 
+***
+
 # System specific configuration
 ## Nintendo 64
 BlueRetro will emulate the device selected in output config #1 on N64 port 1.  
@@ -54,6 +56,8 @@ Only valid for "Gamepad" mode.
 ### Mapping
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & N64 controller buttons label correspondence.
 
+
+***
 
 
 ## GameCube
@@ -87,6 +91,8 @@ See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX
 
 
 
+***
+
 
 ## PSX/PS2
 ### Multitap Config
@@ -117,6 +123,8 @@ Only valid for "Gamepad" mode.
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & PSX/PS2controller buttons label correspondence.
 
 
+***
+
 
 ## Dreamcast
 BlueRetro will emulate the device selected in output config #1 on Dreamcast port 1.  
@@ -142,6 +150,9 @@ Only valid for "Gamepad" & "GamePadAlt" mode.
 * Both: TBD BlueRetro will emulate a Dreamcast controller with VMU & Jump Pack.
 ### Mapping
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & Dreamcast controller buttons label correspondence.
+
+
+***
 
 
 # Others
