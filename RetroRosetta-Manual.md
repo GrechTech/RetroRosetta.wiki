@@ -1,3 +1,5 @@
+Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)
+
 # Quick Start
 [Quick Start PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)
 
