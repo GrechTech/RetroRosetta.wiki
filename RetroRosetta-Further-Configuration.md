@@ -30,59 +30,59 @@ Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretr
 
 # System specific configuration
 ## Nintendo 64
-BlueRetro will emulate the device selected in output config #1 on N64 port 1.
-BlueRetro will emulate the device selected in output config #2 on N64 port 2.
-BlueRetro will emulate the device selected in output config #3 on N64 port 3.
-BlueRetro will emulate the device selected in output config #4 on N64 port 4.
+BlueRetro will emulate the device selected in output config #1 on N64 port 1.  
+BlueRetro will emulate the device selected in output config #2 on N64 port 2.  
+BlueRetro will emulate the device selected in output config #3 on N64 port 3.  
+BlueRetro will emulate the device selected in output config #4 on N64 port 4.  
 
 ### Multitap Config
 Multitap config has no effect.
 
 ### Output Config
-Mode
-GamePad: BlueRetro will emulate a standard N64 controller.
-GamePadAlt: Same as GamePad.
-Keyboard: BlueRetro will emulate a Randnet Keyboard. (Must use "Default Gamepad/Keyboard" preset)
-Mouse: BlueRetro will emulate a N64 Mouse. (Must use "Default Mouse" preset)
-### Accessories
+#### Mode
+* GamePad: BlueRetro will emulate a standard N64 controller.
+* GamePadAlt: Same as GamePad.
+* Keyboard: BlueRetro will emulate a Randnet Keyboard. (Must use "Default Gamepad/Keyboard" preset)
+* Mouse: BlueRetro will emulate a N64 Mouse. (Must use "Default Mouse" preset)
+#### Accessories
 Only valid for "Gamepad" mode.
 
-None: BlueRetro will emulate a standard N64 controller with empty accessory slot.
-Memory: BlueRetro will emulate a standard N64 controller with Controller Pak.
-Rumble: BlueRetro will emulate a standard N64 controller with Rumble Pak.
-Both: NA
+* None: BlueRetro will emulate a standard N64 controller with empty accessory slot.
+* Memory: BlueRetro will emulate a standard N64 controller with Controller Pak.
+* Rumble: BlueRetro will emulate a standard N64 controller with Rumble Pak.
+* Both: NA
 ### Mapping
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & N64 controller buttons label correspondence.
 
 
 
 ## GameCube
-BlueRetro will emulate the device selected in output config #1 on GameCube port 1.
-BlueRetro will emulate the device selected in output config #2 on GameCube port 2.
-BlueRetro will emulate the device selected in output config #3 on GameCube port 3.
-BlueRetro will emulate the device selected in output config #4 on GameCube port 4.
+BlueRetro will emulate the device selected in output config #1 on GameCube port 1.  
+BlueRetro will emulate the device selected in output config #2 on GameCube port 2.  
+BlueRetro will emulate the device selected in output config #3 on GameCube port 3.  
+BlueRetro will emulate the device selected in output config #4 on GameCube port 4.  
 
 ### Multitap Config
 Multitap config has no effect.
 
 ### Output Config
-Mode
-GamePad: BlueRetro will emulate a standard GameCube controller.
-GamePadAlt: Same as GamePad.
-Keyboard: BlueRetro will emulate a ASCII/Sammy Keyboard. (Must use "Default Gamepad/Keyboard" preset)
-Mouse: NA
-### Accessories
+#### Mode
+* GamePad: BlueRetro will emulate a standard GameCube controller.
+* GamePadAlt: Same as GamePad.
+* Keyboard: BlueRetro will emulate a ASCII/Sammy Keyboard. (Must use "Default Gamepad/Keyboard" preset)
+* Mouse: NA
+#### Accessories
 Only valid for "Gamepad" mode.
 
-None: BlueRetro will emulate a standard GameCube controller with rumble disabled.
-Memory: NA
-Rumble: BlueRetro will emulate a standard GameCube controller with rumble enable.
-Both: NA
+* None: BlueRetro will emulate a standard GameCube controller with rumble disabled.
+* Memory: NA
+* Rumble: BlueRetro will emulate a standard GameCube controller with rumble enable.
+* Both: NA
 ### Mapping
-A regular Gamecube controller trigger is composed of two buttons: the analog section and a digital buttons at the end. Wii Original Classic controller and TBD Steam controller work this way. Those two controller will emulate the GameCube mapping properly using default config.
+A regular Gamecube controller trigger is composed of two buttons: the analog section and a digital buttons at the end. Wii Original Classic controller and TBD Steam controller work this way. Those two controller will emulate the GameCube mapping properly using default config.  
 
 Using the default mapping, BlueRetro will map the two section separately. (Use this if playing with Wii Original Classic or TBD Steam controller
-Use the "GameCube Merge analog & digital trigger" preset to emulate the GameCube trigger using only the analog trigger. (Any other type of Bluetooth controller)
+Use the "GameCube Merge analog & digital trigger" preset to emulate the GameCube trigger using only the analog trigger. (Any other type of Bluetooth controller)  
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & GameCube controller buttons label correspondence.
 
 
@@ -92,55 +92,55 @@ See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX
 ### Multitap Config
 ** PS2 Multitap is not supported **
 
-None: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.
-BlueRetro will emulate the device selected in output config #2 on PSX/PS2 port 2.
-Slot 1: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 as configured in output config #1-4.
-BlueRetro will emulate the device selected in output config #5 on PSX/PS2 port 2.
-Slot 2: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.
-BlueRetro will emulate a PSX Multitap with 4 devices on port 2 as configured in output config #2-5.
-Dual: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 & 2 (Total 8 devices) as configured in output config #1-8.
-Alt: NA
+None: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
+BlueRetro will emulate the device selected in output config #2 on PSX/PS2 port 2.  
+Slot 1: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 as configured in output config #1-4.  
+BlueRetro will emulate the device selected in output config #5 on PSX/PS2 port 2.  
+Slot 2: BlueRetro will emulate the device selected in output config #1 on PSX/PS2 port 1.  
+BlueRetro will emulate a PSX Multitap with 4 devices on port 2 as configured in output config #2-5.  
+Dual: BlueRetro will emulate a PSX Multitap with 4 devices on port 1 & 2 (Total 8 devices) as configured in output config #1-8.  
+Alt: NA  
 ### Output Config
-Mode
-GamePad: BlueRetro will emulate a DualShock 2 controller.
-GamePadAlt: BlueRetro will emulate a Flightstick (SCPH-1110 & Green LED mode).
-Keyboard: BlueRetro will emulate a Lightspan Keyboard.
-Mouse: BlueRetro will emulate a PSX Mouse. (Must use "Default Mouse" preset)
-### Accessories
+#### Mode
+* GamePad: BlueRetro will emulate a DualShock 2 controller.
+* GamePadAlt: BlueRetro will emulate a Flightstick (SCPH-1110 & Green LED mode).
+* Keyboard: BlueRetro will emulate a Lightspan Keyboard.
+* Mouse: BlueRetro will emulate a PSX Mouse. (Must use "Default Mouse" preset)
+#### Accessories
 Only valid for "Gamepad" mode.
 
-None: BlueRetro will emulate a DualShock 2 controller with rumble disabled.
-Memory: NA
-Rumble: BlueRetro will emulate a DualShock 2 controller with rumble enable.
-Both: NA
-Mapping
+* None: BlueRetro will emulate a DualShock 2 controller with rumble disabled.
+* Memory: NA
+* Rumble: BlueRetro will emulate a DualShock 2 controller with rumble enable.
+* Both: NA
+### Mapping
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & PSX/PS2controller buttons label correspondence.
 
 
 
 ## Dreamcast
-BlueRetro will emulate the device selected in output config #1 on Dreamcast port 1.
-BlueRetro will emulate the device selected in output config #2 on Dreamcast port 2.
-BlueRetro will emulate the device selected in output config #3 on Dreamcast port 3.
-BlueRetro will emulate the device selected in output config #4 on Dreamcast port 4.
+BlueRetro will emulate the device selected in output config #1 on Dreamcast port 1.  
+BlueRetro will emulate the device selected in output config #2 on Dreamcast port 2.  
+BlueRetro will emulate the device selected in output config #3 on Dreamcast port 3.  
+BlueRetro will emulate the device selected in output config #4 on Dreamcast port 4.  
 
 ### Multitap Config
 Multitap config has no effect.
 
 ### Output Config
-Mode
-GamePad: BlueRetro will emulate a standard Dreamcast controller.
-GamePadAlt: BlueRetro will emulate a non-standard Dreamcast controller with 2nd Joystick, 2nd D-pad & C, D & Z buttons.
-Keyboard: BlueRetro will emulate a Dreamcast Keyboard. (Must use "Default Gamepad/Keyboard" preset)
-Mouse: BlueRetro will emulate a Dreamcast Mouse. (Must use "Default Mouse" preset)
-### Accessories
+#### Mode
+* GamePad: BlueRetro will emulate a standard Dreamcast controller.
+* GamePadAlt: BlueRetro will emulate a non-standard Dreamcast controller with 2nd Joystick, 2nd D-pad & C, D & Z buttons.
+* Keyboard: BlueRetro will emulate a Dreamcast Keyboard. (Must use "Default Gamepad/Keyboard" preset)
+* Mouse: BlueRetro will emulate a Dreamcast Mouse. (Must use "Default Mouse" preset)
+#### Accessories
 Only valid for "Gamepad" & "GamePadAlt" mode.
 
-None: BlueRetro will emulate a Dreamcast controller with 2 empty accessory slots
-Memory: TBD BlueRetro will emulate a Dreamcast controller with VMU.
-Rumble: BlueRetro will emulate a Dreamcast controller with Jump Pack. Experimental
-Both: TBD BlueRetro will emulate a Dreamcast controller with VMU & Jump Pack.
-Mapping
+* None: BlueRetro will emulate a Dreamcast controller with 2 empty accessory slots
+* Memory: TBD BlueRetro will emulate a Dreamcast controller with VMU.
+* Rumble: BlueRetro will emulate a Dreamcast controller with Jump Pack. Experimental
+* Both: TBD BlueRetro will emulate a Dreamcast controller with VMU & Jump Pack.
+### Mapping
 See [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for Bluetooth controller & Dreamcast controller buttons label correspondence.
 
 
