@@ -1,5 +1,7 @@
 [Pin Diagram](https://raw.githubusercontent.com/GrechTech/RetroRosetta/9f959ebe17d28a3aa67b8f5e2d94552b44ad8d74/Documenation/Setup/Diagrams/IO.svg)
 
+Note: All connected cables should be plugged in during use, if you wish to use fewer cables than you have connected, remove the cable and follow the relevant guide for the new jumper pin setup for your number of connections.
+
 # Sony PS1/PS2
 ## Single Port (Emulates one controller or PS1 multitap)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%201%20Player%20Cable%20Setup%20Guide.pdf)
