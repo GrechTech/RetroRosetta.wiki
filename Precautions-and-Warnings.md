@@ -1,5 +1,5 @@
-    • This is DIY hardware provided as is, the buyer accepts responsibility and should acknowledge risk of damage to the unit and anything the unit is connected to in the event of misuse or errors on the users part with setup or wiring of the device.
-    • Documentation is provided as guidance only and should not be followed blindly as to the function or consequence of any connections made by the user. 
+• This is DIY hardware provided as is, the buyer accepts responsibility and should acknowledge risk of damage to the unit and anything the unit is connected to in the event of misuse or errors on the users part with setup or wiring of the device.
+• Documentation is provided as guidance only and should not be followed blindly as to the function or consequence of any connections made by the user. 
     • Always power off the unit before rewiring. Never disconnect any wires or controller ports while the unit is powered on.
     • Ensure no frayed wire strands that may be protruding from the female dupont headers with DIY cables are in contact with any other conductors. 
     • Ensure the device is not placed on top of or otherwise in contact with any metals or otherwise conducting materials.
