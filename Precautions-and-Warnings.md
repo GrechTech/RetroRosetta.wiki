@@ -1,7 +1,7 @@
-• This is DIY hardware provided as is, the buyer accepts responsibility and should acknowledge risk of damage to the unit and anything the unit is connected to in the event of misuse or errors on the users part with setup or wiring of the device.
-• Documentation is provided as guidance only and should not be followed blindly as to the function or consequence of any connections made by the user. 
-• Always power off the unit before rewiring. Never disconnect any wires or controller ports while the unit is powered on.
-• Ensure no frayed wire strands that may be protruding from the female dupont headers with DIY cables are in contact with any other conductors. 
+• This is DIY hardware provided as is, the buyer accepts responsibility and should acknowledge risk of damage to the unit and anything the unit is connected to in the event of misuse or errors on the users part with setup or wiring of the device.  
+• Documentation is provided as guidance only and should not be followed blindly as to the function or consequence of any connections made by the user.  
+• Always power off the unit before rewiring. Never disconnect any wires or controller ports while the unit is powered on.  
+• Ensure no frayed wire strands that may be protruding from the female dupont headers with DIY cables are in contact with any other conductors.  
 • Ensure the device is not placed on top of or otherwise in contact with any metals or otherwise conducting materials.  
 • Always use a multimeter to perform a continuity check between pins for shorts prior to powering the unit on.  
 • Always use a multi-meter to check that the expected power, data and ground wires of a given cable are producing expected results with reference to their voltage and signal, prior to connecting them to the RetroRosetta unit.  
