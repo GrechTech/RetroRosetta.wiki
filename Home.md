@@ -5,6 +5,7 @@ If your unit is not pre-assembled, or you want to create additional cables for e
 Also see the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/CaseAssembly.pdf)
   
   
+***
   
 
 For detailed information and configuration of the emulated controller type, custom mappings, updating the BlueRetro firmware, ect, see 
