@@ -43,5 +43,9 @@ Power any system via USB to relieve strain on the original console power supply
 ## 4 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%204%20Player%20Cable%20Setup%20Guide.pdf)
 
+# Wii-Ext (Mini NES/SNES Classic Edition)
+## 1 Player
+## 2 Player
+
 # Others
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
