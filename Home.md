@@ -4,7 +4,7 @@ To get started with your RetroRosetta unit, first check out [the Precautions and
 
 If your unit is not pre-assembled, or you want to create additional cables for extra players or other consoles, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
 
-Also see the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/CaseAssembly.pdf)
+Also see the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/CaseAssembly2.pdf)
   
   
 ***
