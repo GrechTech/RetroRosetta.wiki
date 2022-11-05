@@ -1,5 +1,3 @@
-[PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Warnings.pdf)
-
 *  Documentation is provided as guidance only and should not be followed blindly as to the function or consequence of any connections made by the user.  
 *  Always power off the unit before rewiring. Never disconnect any wires or controller ports while the unit is powered on.  
 *  Ensure no frayed wire strands that may be protruding from the female dupont headers with DIY cables are in contact with any other conductors.  
