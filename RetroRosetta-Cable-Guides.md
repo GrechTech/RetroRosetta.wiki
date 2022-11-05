@@ -7,45 +7,45 @@
 Power any system via USB to avoid load on the original console power supply   
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/USB%20Power%20Cable%20Setup%20Guide.pdf)
 # Sony PS1/PS2
-## Single Port (Emulates one controller or PS1 multitap)
+### Single Port (Emulates one controller or PS1 multitap)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%201%20Player%20Cable%20Setup%20Guide.pdf)
-## Dual Port (Emulates two controllers or PS1 multitaps)
+### Dual Port (Emulates two controllers or PS1 multitaps)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%202-4%20Player%20Cable%20Setup%20Guide.pdf)
 
 # Nintendo 64
-## 1 Player
+### 1 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/N64%201%20Player%20Cable%20Setup%20Guide.pdf)
-## 2 Player
+### 2 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/N64%202%20Player%20Cable%20Setup%20Guide.pdf)
-## 3 Player
+### 3 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/N64%203%20Player%20Cable%20Setup%20Guide.pdf)
-## 4 Player
+### 4 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/N64%204%20Player%20Cable%20Setup%20Guide.pdf)
 
 # Nintendo GameCube
-## 1 Player
+### 1 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/NGC%201%20Player%20Cable%20Setup%20Guide.pdf)
-## 2 Player
+### 2 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/NGC%202%20Player%20Cable%20Setup%20Guide.pdf)
-## 3 Player
+### 3 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/NGC%203%20Player%20Cable%20Setup%20Guide.pdf)
-## 4 Player
+### 4 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/NGC%204%20Player%20Cable%20Setup%20Guide.pdf)
 
 # Sega Dreamcast
-## 1 Player
+### 1 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%201%20Player%20Cable%20Setup%20Guide.pdf)
-## 2 Player
+### 2 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%202%20Player%20Cable%20Setup%20Guide.pdf)
-## 3 Player
+### 3 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%203%20Player%20Cable%20Setup%20Guide.pdf)
-## 4 Player
+### 4 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/DC%204%20Player%20Cable%20Setup%20Guide.pdf)
 
 # Wii-Ext (Mini NES/SNES Classic Edition)
-## 1 Player
+### 1 Player
 [SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_1P.svg)
-## 2 Player
+### 2 Player
 [SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_2P.svg)
 
 # Others
