@@ -4,8 +4,8 @@
 *  Always power off the unit before rewiring. Never disconnect any wires or controller ports while the unit is powered on.  
 *  Ensure no frayed wire strands that may be protruding from the female dupont headers with DIY cables are in contact with any other conductors.  
 *  Ensure the device is not placed on top of or otherwise in contact with any metals or otherwise conducting materials.  
-*  Always use a multimeter to perform a continuity check between pins for shorts prior to powering the unit on.  
-*  Always use a multi-meter to check that the expected power, data and ground wires of a given cable are producing expected results with reference to their voltage and signal, prior to connecting them to the RetroRosetta unit.  
+*  It is recommended to use a multimeter to perform a continuity check between pins for shorts prior to powering the unit on.  
+*  It is recommended to use a multi-meter to check that the expected power, data and ground wires of a given cable are producing expected results with reference to their voltage and signal, prior to connecting them to the RetroRosetta unit.  
 *  Never connect a Ground wire to a pin that is highlighted in Red in the RetroRosetta IO diagram.  
 *  Never connect a Power wire to a pin that is highlighted in Blue in the RetroRosetta IO diagram.  
 *  Only ever place jumper caps in the orientation shown in diagrams (Horizontal/tangential to the longest dimension of the board). Placing jumper caps vertically (across the longest dimension of the board) is not required for any configuration, and introduces a severe risk of damaging the unit and the console.  
