@@ -5,7 +5,6 @@
 **Note:** All cables connected to the RetroRosetta unit should be plugged into the console during use, if you wish to plug in fewer cables than you have connected (Eg you have 4 cables connected to the RetroRosetta, but you are also using a standard controller with the console, so can only plug 3 in), remove the cable and follow the relevant guide for the new pin/jumper setup for your number of connections/players.
 # USB Power
 Power any system via USB to avoid load on the original console power supply   
-## All Systems
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/USB%20Power%20Cable%20Setup%20Guide.pdf)
 # Sony PS1/PS2
 ## Single Port (Emulates one controller or PS1 multitap)
