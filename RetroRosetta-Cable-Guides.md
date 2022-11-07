@@ -45,10 +45,8 @@ Power any system via USB to avoid load on the original console power supply (Com
 # Wii-Ext (Mini NES/SNES Classic Edition)
 ### 1 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/Wii%201%20Player%20Cable%20Setup%20Guide.pdf)
-[SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_1P.svg)
 ### 2 Player
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/Wii%202%20Player%20Cable%20Setup%20Guide.pdf)
-[SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_2P.svg)
 
 # Others
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
