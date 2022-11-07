@@ -1,4 +1,4 @@
-To get started with your RetroRosetta unit, first check out [the Precautions and Warnings,](https://github.com/GrechTech/RetroRosetta/wiki/Precautions-and-Warnings) and then see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual)
+To get started with your RetroRosetta unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual)
 
 ***
 
