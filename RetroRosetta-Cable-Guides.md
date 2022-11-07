@@ -6,14 +6,11 @@
 # USB Power
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems) 
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/USB%20Power%20Cable%20Setup%20Guide.pdf)
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_2P.svg)
 # Sony PS1/PS2
 ### Single Port (Emulates one controller or PS1 multitap)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%201%20Player%20Cable%20Setup%20Guide.pdf)
-[SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_2P.svg)
 ### Dual Port (Emulates two controllers or PS1 multitaps)
 [PDF](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Setup/PS%202-4%20Player%20Cable%20Setup%20Guide.pdf)
-[SVG](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Documenation/Setup/Diagrams/WiiExt_2P.svg)
 
 # Nintendo 64
 ### 1 Player
