@@ -9,5 +9,6 @@ If your unit is not pre-assembled, or you want to create additional cables for e
 
 Also see the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/CaseAssembly2.pdf)
   
+***
 
 For further information on flashing the device via USB/Serial, or connecting the unit to read from the serial output, see the [Extra Programming document here.](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/ExtraProgramming.pdf)
