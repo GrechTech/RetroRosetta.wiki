@@ -6,7 +6,7 @@
 5. The status LED (Red) will stop flashing when the first controller is paired
 ![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
 ***
-![Button Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/BTN.png)
+
 # Button Quick Guide
 * BOOT (Left Button - Dot):
 	* Short press (outside BT inquiry mode): Disconnect all Bluetooth devices from the adapter.
@@ -15,6 +15,7 @@
 	* 10 sec hold: Factory reset the RetroRosetta unit to default configuration and clear BT pairing keys.
 * EN (Right Button - Line): Reboot the RetroRosetta unit.
 
+![Button Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/BTN.png)
 ***
 
 # Pairing
