@@ -40,6 +40,8 @@ Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/
 Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretro.io/ to configure the adapter.
 **The config mode is only available if no controller is connected. Supported only in Desktop or Android Chrome**
 
+![Screenshot of BlueRetro web config page](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/WEB.png)
+
 ***
 
 # System specific configuration
