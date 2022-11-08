@@ -4,7 +4,7 @@
 3. Turn on your console, the power LED (Green) on the RetroRosetta unit should light up, and the status LED (Red) should flash
 4. Put your controller into pairing mode, [for tips follow the pairing guide for your controller below.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual#pairing)
 5. The status LED (Red) will stop flashing when the first controller is paired
-![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LED.png)
+![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
 ***
 ![Button Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/BTN.png)
 # Button Quick Guide
