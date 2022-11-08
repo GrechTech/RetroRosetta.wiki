@@ -6,7 +6,7 @@ Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)
 
 # Quick Start
 1. If required, create or connect your cables to the [RetroRosetta unit by following the guide for your system](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
-2. Making sure your intended console is turned off, connect all the controller cables to the console in the correct order
+2. Making sure your intended console is turned off, connect all the controller cables to the console in the correct player order
 3. Turn on your console, the power LED (Green) on the RetroRosetta unit should light up, and the status LED (Red) should flash
 4. Put your controller into pairing mode, [for tips follow the pairing guide for your controller below.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual#pairing)
 5. The status LED (Red) will stop flashing when the first controller is paired
