@@ -2,21 +2,18 @@
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner wires from the cable and strip 5mm from each wire
-
-![](Aspose.Words.6a644b84-7d7c-42b3-8386-c5709a7ce205.001.png)
-
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/N64_Conn.png)
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
 
 ## **Crimping**
 1. Place the wire in a female Dupont crimp
 1. Fold the pull relief around the wire
-
-![](Aspose.Words.6a644b84-7d7c-42b3-8386-c5709a7ce205.002.png)
-
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
 1. Use a crimping tool to shrink the connector around the wire ends
 1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
-   ## ![](Aspose.Words.6a644b84-7d7c-42b3-8386-c5709a7ce205.003.png)**N64 1 Player connection diagram**
-   ## **N64 1 Player connection guide**
+## **N64 1 Player connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/N64_1P.png)
+## **N64 1 Player connection guide**
 1. Place the jumper caps on rows 2, 5, 8, 13, 14, 15, 16, 17, 18, 19 and 20
 1. Connect the red wire to pin 7A
 1. Connect the black wire to pin 6A
