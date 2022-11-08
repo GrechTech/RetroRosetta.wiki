@@ -3,7 +3,7 @@
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner wires from the cable and strip 5mm from the 5V, GND and Data wires, which are yellow [Pin 3], red [Pin 2] and green [Pin 6] respectively on OEM hardware. Cut down the remaining wires or terminate them with insulated tape
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
-   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/GameCube_1P.png)
+   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Gamecube_Conn.png)
    ###
  ## **Crimping**
 1. Place the wire in a female Dupont crimp
@@ -11,7 +11,8 @@
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
 1. Use a crimping tool to shrink the connector around the wire ends
 1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
-## **NGC 1 Player connection d![](Aspose.Words.a16e31a6-6cee-4feb-bb1a-978e7601f120.003.png)iagram**
+## **NGC 1 Player connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/GameCube_1P.png)
 ## **NGC 1 Player connection guide**
 1. Place the jumper caps on rows 2, 5, 8, 13, 14, 15, 16, 17, 18 and 19
 1. On row 20, place the jumper cap across the two central pins (20B & 20C) of the row
