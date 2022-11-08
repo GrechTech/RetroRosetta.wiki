@@ -16,7 +16,7 @@
 1. Use a crimping tool to shrink the connector around the wire ends
 1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
    ## **Dreamcast 1 Player connection diagram**
-[](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_1P.png)!
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_1P.png)
    ## **Dreamcast 1 Player connection guide**
 1. Place the jumper caps on rows 1, 4, 7, 8, 13, 14, 15, 16, 17, 18, 19, 20
 1. Connect the blue wire [Pin 4] to pin 2A
