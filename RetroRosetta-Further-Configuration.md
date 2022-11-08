@@ -1,12 +1,11 @@
 Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
 
-![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
-
 # LED status
 * Solid: An error occurred, try a power cycle.
 * Pulsing: Bluetooth inquiry mode enabled (new pairing).
 * Off: No error and Bluetooth inquiry mode disabled.
 
+![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
 
 # System macro
 Refer to [BlueRetro mapping reference](https://docs.google.com/spreadsheets/d/e/2PACX-1vT9rPK2__komCjELFpf0UYz0cMWwvhAXgAU7C9nnwtgEaivjsh0q0xeCEiZAMA-paMrneePV7IqdX48/pubhtml) for specific buttons.
