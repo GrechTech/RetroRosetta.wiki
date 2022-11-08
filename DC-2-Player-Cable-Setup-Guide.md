@@ -4,20 +4,19 @@
 1. Isolate the inner wires from the cable and strip 5mm from each wire
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
 1. Repeat steps 1 to 4 for a second cable
-   ### ![](Aspose.Words.0f4d74b6-1767-4a31-bf64-a98ffe084a1c.001.png)
+   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
    ###
-   ##
-   ##
    ## **Crimping**
 1. Place the wire in a female Dupont crimp
 1. Fold the pull relief around the wire
 
-![](Aspose.Words.0f4d74b6-1767-4a31-bf64-a98ffe084a1c.002.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_Conn.png)
 
 1. Use a crimping tool to shrink the connector around the wire ends
 1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
-   ## **Dreamcast 2 Player connection d![](Aspose.Words.0f4d74b6-1767-4a31-bf64-a98ffe084a1c.003.png)iagram**
-   ## **Dreamcast 2 Player connection guide**
+## **Dreamcast 2 Player connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_2P.png)
+## **Dreamcast 2 Player connection guide**
 1. Place the jumper caps on rows 1, 7, 13, 14, 15, 16, 17, 18, 19, 20
 1. Connect the blue wire [Pin 4] of Player 1 to pin 2A
 1. Connect the white (OG yellow) wire [Pin 5] of Player 1 to pin 5B
