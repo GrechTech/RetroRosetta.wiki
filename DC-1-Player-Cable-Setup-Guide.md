@@ -3,7 +3,7 @@
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner wires from the cable and strip 5mm from each wire
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
-   ### ![](Aspose.Words.5f1990bc-8ac8-4dcc-af96-dd0c19ebe0ac.001.png)
+   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
    ###
    ##
    ##
