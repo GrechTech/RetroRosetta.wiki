@@ -52,9 +52,7 @@ Red - 3V3
 1. Add an additional pull-up for pin 8B
    (Via a jumper wire when using the GrechTech Pull Up board)
 1. Connect the pull up resistors powered side to pin 14A
-
-(Via a jumper wire when using the GrechTech Pull Up board)
-
+   (Via a jumper wire when using the GrechTech Pull Up board)
 1. Connect the white wire of Wii-Ext port 1 to pin 15A
 1. Connect the black wire of Wii-Ext port 1 to pin 13A
 1. Connections should now resemble the diagram
