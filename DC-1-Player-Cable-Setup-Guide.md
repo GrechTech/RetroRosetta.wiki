@@ -5,8 +5,8 @@
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
    ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_Conn.png)
    ###
-   ## **Crimping**
-   1. Place the wire in a female Dupont crimp
+## **Crimping**
+1. Place the wire in a female Dupont crimp
 1. Fold the pull relief around the wire
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
 1. Use a crimping tool to shrink the connector around the wire ends
