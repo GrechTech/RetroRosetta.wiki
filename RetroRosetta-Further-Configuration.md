@@ -1,5 +1,7 @@
 Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
 
+![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
+
 # LED status
 * Solid: An error occurred, try a power cycle.
 * Pulsing: Bluetooth inquiry mode enabled (new pairing).
