@@ -4,23 +4,17 @@
 1. Cut down the red wire and terminate it with insulated tape
 1. Strip 5mm from the remaining wires. 
 1. Crimp each stripped wire with a female Dupont crimp in line with the crimping guide
-   ### ![](Aspose.Words.9f699d11-d238-4a3f-bfc4-8a6f47ea62d1.001.png)
+   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PS_Conn.png)
    ###
-   ##
-
-
-
-##
 ## **Crimping**
 1. Place the wire in a female Dupont crimp
-1. Fold the pull relief around the wire
-
-![](Aspose.Words.9f699d11-d238-4a3f-bfc4-8a6f47ea62d1.002.png)
-
+1. Fold the pull relief around the wire  
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
 1. Use a crimping tool to shrink the connector around the wire ends
 1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
-   ## **PS1/PS2 Single Port (1 Player or Multitap) connection d![](Aspose.Words.9f699d11-d238-4a3f-bfc4-8a6f47ea62d1.003.png)iagram**
-   ## **PS1/PS2 Single Port (1 Player or Multitap) connection guide**
+## **PS1/PS2 Single Port (1 Player or Multitap) connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PSX_1P.png)
+## **PS1/PS2 Single Port (1 Player or Multitap) connection guide**
 1. Place the jumper caps on rows 2, 8, 13, 14, 15 and 18
 1. On row 20, place the jumper cap across the two central pins (20B & 20C) of the row
 1. Connect the green wire (Port pin 9) to pin 5B
