@@ -1,9 +1,3 @@
-[PDF Version](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)  
-
-
-Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
-***
-
 # Quick Start
 1. If required, create or connect your cables to the [RetroRosetta unit by following the guide for your system](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 2. Making sure your intended console is turned off, connect all the controller cables to the console in the correct player order
@@ -140,3 +134,10 @@ Note only official PS3 controllers are supported.
        
 ### Reconnect
     Press PS button to reconnect to the RetroRosetta unit.
+
+***
+***
+[PDF Version](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/Quickstart%20Guide.pdf)  
+
+
+Adapted from the [BlueRetro wiki](https://github.com/darthcloud/BlueRetro/wiki/)  
