@@ -1,7 +1,7 @@
 # GrechTech Buffered Level Shifter PCB
 Bi-directional buffered level shifter using 16 tri-state bus buffer gates (4x SN74AHCT125N) with configurable supply voltages in a Pi Zero form factor
 ## Full Diagram
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/D1.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/BoardB.png)
 ## SN74AHCT125 Logic Description
 A given input is labelled with a ‘Y’ suffix, the corresponding output uses an ‘A’ Suffix, and corresponding Output-Enable pin uses an ‘E’ suffix.
 
