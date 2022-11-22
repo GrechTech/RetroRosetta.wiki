@@ -5,10 +5,10 @@ For detailed information and configuration of the emulated controller type, cust
 
 ***
 
+If your unit is not pre-assembled, follow the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Case-Assembly-Guide)
+
 If your unit is not pre-assembled, or you want to create additional cables for extra players or other consoles, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
 
-Also see the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Case-Assembly-Guide)
-  
 
 **[Advanced users/developers]** For further information on flashing the device via USB/Serial, or connecting the unit to read from the serial output, see the [Extra Programming document here.](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/ExtraProgramming.pdf)
 
