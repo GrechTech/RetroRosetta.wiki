@@ -1,6 +1,6 @@
 To get started with your RetroRosetta unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual)
 
-For detailed information and configuration of the emulated controller type, custom mappings, updating the BlueRetro firmware, ect, see 
+For enabling **Rumble, Memory Park support** and detailed information and configuration of the emulated controller type, custom mappings, updating the BlueRetro firmware, ect, see 
 [the Further Configuration section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Further-Configuration)
 
 ***
