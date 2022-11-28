@@ -8,7 +8,9 @@
 
 4 x M2.5 \* 25mm white plastic spacers (Threaded hex)
 
-4 to 8 x M2.5 \* 2mm white plastic spacers (Unthreaded smooth)
+4 x M2.5 \* 2mm white plastic spacers (Unthreaded smooth)
+
+8 x M2.5 \* 0.5mm white plastic spacers (Unthreaded smooth)
 
 2x Main acrylic case sheet
 
