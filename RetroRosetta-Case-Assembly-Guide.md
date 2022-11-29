@@ -19,7 +19,7 @@
 ## **Recommended tools**
 PH00 screwdriver
 
-M2.5 hex wrench/spanner OR small mole grips
+[Optional] M2.5 hex wrench/spanner OR small mole grips
 ## **Instructions**
 1. Connect all cables and jumper caps to your PCB according to the cable instructions for your system
 1. Place the four 25mm long bolts into the four holes marked on one of the plastic case sheets. The matte side of the sheet should face towards the head of the bolts.
