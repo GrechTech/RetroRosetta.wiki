@@ -1,7 +1,7 @@
 ## **NGC cable assembly**
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
-1. Isolate the inner wires from the cable and strip 5mm from the 5V, GND and Data wires, which are yellow [Pin 3], red [Pin 2] and green [Pin 6] respectively on OEM hardware. Cut down the remaining wires or terminate them with insulated tape
+1. Isolate the inner wires from the cable and strip 5mm from the 5V, Data and GND wires, which are yellow [Pin 3], red [Pin 2] and green [Pin 6] respectively on OEM hardware. Cut down the remaining wires or terminate them with insulated tape
 1. Crimp each wire with a female Dupont crimp in line with the crimping guide
    ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Gamecube_Conn.png)
    ###
