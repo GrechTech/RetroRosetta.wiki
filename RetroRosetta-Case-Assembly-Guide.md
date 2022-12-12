@@ -1,4 +1,6 @@
 # **Basic Case Assembly**
+NOTE: Please be careful with the case shell before fitting, and avoid flexing any parts, including the button tabs, until after the case is fitted to the shell. 
+
 ## **Parts**
 8 x M2.5 hex nuts
 
