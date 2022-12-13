@@ -11,6 +11,3 @@ If your unit is not pre-assembled, or you want to create additional cables for e
 
 
 **[Advanced users/developers]** For further information on flashing the device via USB/Serial, or connecting the unit to read from the serial output, see the [Extra Programming document here.](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/ExtraProgramming.pdf)
-
-
-### [PDF docs zip folder](https://github.com/GrechTech/RetroRosetta/archive/refs/heads/main.zip)
