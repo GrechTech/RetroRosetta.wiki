@@ -3,16 +3,8 @@
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Cut down the red wire and terminate it with insulated tape
 1. Strip 5mm from the remaining wires. 
-1. Crimp each stripped wire with a female Dupont crimp in line with the crimping guide
-1. Repeat steps 1 to 4 for a second cable
-   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PS_Conn.png)
-   ###
-## **Crimping**
-1. Place the wire in a female Dupont crimp
-1. Fold the pull relief around the wire  
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
-1. Use a crimping tool to shrink the connector around the wire ends
-1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
+1. Crimp each wire with a female Dupont crimp in line with the 
+[Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
    ## **PS1/PS2 Dual Port (2 Players or Multitaps) connection diagram**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PSX_2P.png)
    ## **PS1/PS2 Dual Port (2 Players or Multitaps) connection guide**
