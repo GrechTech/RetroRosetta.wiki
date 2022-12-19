@@ -10,6 +10,7 @@
 1. Isolate the inner PWR (Red) and GND (Black) wires from the cable and strip 5mm from each wire
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
+
 ## **Pull-Ups**
 A 1K ohm pull-up resistor to 3.3V is required on each of the data lines for each port.
 
