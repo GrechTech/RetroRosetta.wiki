@@ -2,16 +2,8 @@
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner wires from the cable and strip 5mm from the 5V, GND and Data wires, which are yellow [Pin 3], red [Pin 2] and green [Pin 6] respectively on OEM hardware. Cut down the remaining wires or terminate them with insulated tape
-1. Crimp each wire with a female Dupont crimp in line with the crimping guide
-1. Repeat steps 1 to 4 for a second, third and fourth cable
-   ### ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Gamecube_Conn.png)
-   ###
-## **Crimping**
-1. Place the wire in a female Dupont crimp
-1. Fold the pull relief around the wire  
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
-1. Use a crimping tool to shrink the connector around the wire ends
-1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
+1. Crimp each wire with a female Dupont crimp in line with the 
+[Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
 ## **NGC 4 Player connection diagram**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/GameCube_4P.png)
 ## **NGC 4 Player connection guide**
