@@ -8,13 +8,8 @@
 1. If recycling a cable from a broken cable, or if using an extension cable [A USB power-only/no-data cable is recommended], cut the cable 10-40cm from the plug end that you would like to connect to your USB power source (Eg USB-A Male, USB-C Female, USB Micro Female, ect) 
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner PWR (Red) and GND (Black) wires from the cable and strip 5mm from each wire
-1. Crimp each wire with a female Dupont crimp in line with the crimping guide
-## **Crimping**
-1. Place the wire in a female Dupont crimp
-1. Fold the pull relief around the wire  
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
-1. Use a crimping tool to shrink the connector around the wire ends
-1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
+1. Crimp each wire with a female Dupont crimp in line with the 
+[Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
    ## **Pull-Ups**
 A 1K ohm pull-up resistor to 3.3V is required on each of the data lines for each port.
 
