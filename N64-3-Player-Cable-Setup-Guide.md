@@ -3,15 +3,8 @@
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Isolate the inner wires from the cable and strip 5mm from each wire
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/N64_Conn.png)
-1. Crimp each wire with a female Dupont crimp in line with the crimping guide
-1. Repeat steps 1 to 4 for a second and third cable
-
-## **Crimping**
-1. Place the wire in a female Dupont crimp
-1. Fold the pull relief around the wire  
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Crimp.png)
-1. Use a crimping tool to shrink the connector around the wire ends
-1. Slide the connector housing onto the crimp until it mounts, making sure the orientation is correct
+1. Crimp each wire with a female Dupont crimp in line with the 
+[Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
 ## **N64 3 Player connection diagram**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/N64_3P.png)
 ## **N64 3 Player connection guide**
