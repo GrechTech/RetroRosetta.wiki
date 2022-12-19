@@ -8,11 +8,8 @@ Power any system via USB to avoid load on the original console power supply (Com
 [Web](https://github.com/GrechTech/RetroRosetta/wiki/USB-Power-Cable-Setup-Guide)  
 
 # Sony PS1/PS2
-### Single Port (Emulates one controller or PS1 multitap)
-[Web](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide)  
-
-### Dual Port (Emulates two controllers or PS1 multitaps)
-[Web](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
+[Single Port (Emulates one controller or PS1 multitap)](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide) / 
+[Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
 
 
 # Nintendo 64
