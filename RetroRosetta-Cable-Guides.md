@@ -7,11 +7,6 @@
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems)  
 [Web](https://github.com/GrechTech/RetroRosetta/wiki/USB-Power-Cable-Setup-Guide)  
 
-# Sony PS1/PS2
-[Single Port (Emulates one controller or PS1 multitap)](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide)   
-[Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
-
-
 # Nintendo 64
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-1-Player-Cable-Setup-Guide) / 
 [2 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-2-Player-Cable-Setup-Guide) / 
@@ -37,6 +32,9 @@ Power any system via USB to avoid load on the original console power supply (Com
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-1-Player-Cable-Setup-Guide) / 
 [2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-2-Player-Cable-Setup-Guide)
 
+# Sony PS1/PS2
+[Single Port (Emulates one controller or PS1 multitap)](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide)   
+[Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
 
 # Others
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
