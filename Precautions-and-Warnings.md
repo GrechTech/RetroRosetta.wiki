@@ -9,7 +9,6 @@
 *  Only ever place jumper caps in the orientation shown in diagrams (Horizontal/tangential to the longest dimension of the board). Placing jumper caps vertically (across the longest dimension of the board) is not required for any configuration, and introduces a severe risk of damaging the unit and the console.  
 *  Only ever place wires in the positions shown in diagrams, taking particular care with any wires placed on any A, C or D columns of pins. Double check wires are correct before powering the unit on.  
 *  During certain system modes the unit can get warm, ensure the unit is properly ventilated, never left in direct sunlight while in use, is not left near heat exhausts or on top of warm surfaces (Including some consoles) and not left in direct contact with any flammable materials.  
-*  Monitor the temperature of the unit when used in ambient temperatures above 45 degrees Celsius.  
 *  Do not touch the metal pins or any other exposed conductors on the unit with your bare skin
 *  Keep the unit dry and away from moisture.  
 *  Do not use the unit with moist, damp or wet hands or gloves.  
