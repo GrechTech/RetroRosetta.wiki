@@ -5,6 +5,7 @@
 *  It is recommended to use a multimeter to perform a continuity check between pins for shorts prior to powering the unit on.  
 *  It is recommended to use a multi-meter to check that the expected power, data and ground wires of a given cable are producing expected results with reference to their voltage and signal, prior to connecting them to the RetroRosetta unit.  
 *  Never connect a Ground wire to a pin that is highlighted in Red in the RetroRosetta IO diagram.  
+![Positive power pins](https://github.com/GrechTech/RetroRosetta/raw/main/Wiki/3v3.png)
 *  Never connect a Power wire to a pin that is highlighted in Blue in the RetroRosetta IO diagram.  
 *  Only ever place jumper caps in the orientation shown in diagrams (Horizontal/tangential to the longest dimension of the board). Placing jumper caps vertically (across the longest dimension of the board) is not required for any configuration, and introduces a severe risk of damaging the unit and the console.  
 *  Only ever place wires in the positions shown in diagrams, taking particular care with any wires placed on any A, C or D columns of pins. Double check wires are correct before powering the unit on.  
