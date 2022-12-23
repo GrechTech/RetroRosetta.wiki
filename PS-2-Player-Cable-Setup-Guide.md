@@ -9,7 +9,8 @@
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PSX_2P.png)
    ## **PS1/PS2 Dual Port (2 Players or Multitaps) connection guide**
 1. Place a jumper cap on row 18
-1. On row 20, place the jumper cap across the two central pins (20B & 20C) of the row
+1. If not using a quickswap header, then on row 20, place the jumper cap across the two central pins (20B & 20C) of the row  
+If you are using a quickswap header, then use a jumper wire to connect pin 20B to pin 3A
 1. Connect the green wire (Port pin 9) of the Player 1 cable to pin 5B
 1. Connect the brown wire (Port pin 1) of the Player 1 cable to pin 6B
 1. Connect the blue wire (Port pin 7) of the Player 1 cable to pin 16B
