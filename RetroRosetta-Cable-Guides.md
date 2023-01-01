@@ -55,28 +55,28 @@ Coming Soon
 
 
 # Sega Master System / SG-1000 / SC-3000 / Mk3 (DE9 port) * 
-[1 Player / 2 Player]()  
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Master-System-Cable-Setup-Guide)  
 
 
 # Sega Mega Drive / Genesis (DE9 port) * 
-[1 Player / 2 Player]()  
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Genesis-Mega-Drive-Cable-Setup-Guide)  
 
 
 # Atari Joystick (DE9 port) * 
 (Atari 400 / 800 / 2600 / 7200 / ST, Commodore VIC-20 / C64 / C128 / Amiga, Sinclair Kempston / Interface 2)  
-[1 Player / 2 Player]()  
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Atari-Joystick-Cable-Setup-Guide)  
 
 
 # 3DO (DE9 port) * 
-[1 Player]()  
+[1 Player](https://github.com/GrechTech/RetroRosetta/wiki/3DO-Cable-Setup-Guide)  
 
 
 # Amstrad CPC (DE9 port) * 
-[1 Player / 2 Player]() 
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Amstrad-CPC-Cable-Setup-Guide) 
 
 
 # MSX (DE9 port) * 
-[1 Player / 2 Player]() 
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/MSX-Cable-Setup-Guide) 
 
 # Others
 Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA *  
