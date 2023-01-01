@@ -3,6 +3,9 @@
 [Pin Diagram](https://raw.githubusercontent.com/GrechTech/RetroRosetta/9f959ebe17d28a3aa67b8f5e2d94552b44ad8d74/Documenation/Setup/Diagrams/IO.svg)
 
 **Note:** All cables connected to the RetroRosetta unit should be plugged into the console during use, if you wish to plug in fewer cables than you have connected (Eg you have 4 cables connected to the RetroRosetta, but you are also using a standard controller with the console, so can only plug 3 in), remove the cable and follow the relevant guide for the new pin/jumper setup for your number of connections/players.
+
+*** =  Requires LevelShifter**
+
 # USB Power
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems)  
 [Web](https://github.com/GrechTech/RetroRosetta/wiki/USB-Power-Cable-Setup-Guide)  
@@ -32,11 +35,11 @@ Power any system via USB to avoid load on the original console power supply (Com
 [4 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-4-Player-Cable-Setup-Guide)
 
 
-# [Requires LevelShifter] SNES / SFC
+# SNES / SFC * 
 Coming Soon  
 
 
-# [Requires LevelShifter] NES / FC
+# NES / FC *
 Coming Soon  
 
 
@@ -47,34 +50,34 @@ Coming Soon
 [4 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-4-Player-Cable-Setup-Guide)
 
 
-# [Requires LevelShifter] Sega Saturn
+# Sega Saturn * 
 Coming Soon  
 
 
-# [Requires LevelShifter] Sega Master System / SG-1000 / SC-3000 / Mark III (DE9 port)
+# Sega Master System / SG-1000 / SC-3000 / Mark III (DE9 port) * 
 [1 Player / 2 Player]()  
 
 
-#  [Requires LevelShifter] Sega Mega Drive / Genesis (DE9 port)
+# Sega Mega Drive / Genesis (DE9 port) * 
 [1 Player / 2 Player]()  
 
 
-# [Requires LevelShifter] Atari Joystick (DE9 port)
+# Atari Joystick (DE9 port) * 
 (Atari 400 / 800 / 2600 / 7200 / ST, Commodore VIC-20 / C64 / C128 / Amiga, Sinclair Kempston / Interface 2)  
 [1 Player / 2 Player]()  
 
 
-# [Requires LevelShifter] 3DO (DE9 port)
+# 3DO (DE9 port) * 
 [1 Player]()  
 
 
-# [Requires LevelShifter] Amstrad CPC (DE9 port)
+# Amstrad CPC (DE9 port) * 
 [1 Player / 2 Player]() 
 
 
-# [Requires LevelShifter] MSX (DE9 port)
+# MSX (DE9 port) * 
 [1 Player / 2 Player]() 
 
 # Others
-Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA  
+Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA *  
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
