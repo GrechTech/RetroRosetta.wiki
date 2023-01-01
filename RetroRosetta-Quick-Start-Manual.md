@@ -1,5 +1,5 @@
 # Quick Start
-**Hint: For N64, you can switch between the two paks with the Home button**
+**Hint: For N64, you can switch between Rumble and Memory paks with the Home button**
 ***
 
 1. If required, create or connect your cables to the [RetroRosetta unit by following the guide for your system](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
