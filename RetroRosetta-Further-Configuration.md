@@ -45,6 +45,7 @@ Power on the RetroRosetta unit and connect via Web Bluetooth at https://blueretr
 ***
 
 # System specific configuration
+**Hint: You can switch between Rumble and Memory paks with the Home button**
 ## Nintendo 64
 BlueRetro will emulate the device selected in output config #1 on N64 port 1.  
 BlueRetro will emulate the device selected in output config #2 on N64 port 2.  
