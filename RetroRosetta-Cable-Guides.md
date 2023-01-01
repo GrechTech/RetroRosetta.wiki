@@ -54,7 +54,7 @@ Coming Soon
 Coming Soon  
 
 
-# Sega Master System / SG-1000 / SC-3000 / Mark III (DE9 port) * 
+# Sega Master System / SG-1000 / SC-3000 / Mk3 (DE9 port) * 
 [1 Player / 2 Player]()  
 
 
