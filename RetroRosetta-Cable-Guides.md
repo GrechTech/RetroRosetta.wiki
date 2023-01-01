@@ -60,7 +60,7 @@ Coming Soon
 
 
 # [Requires LevelShifter] Atari Joystick (DE9 port)
-(Atari 400 / 800 / 2600 / 7200 / ST, Commodore VIC-20 / C64 / C128 / Amiga, Sinclair Kempston / Interface 2) 
+(Atari 400 / 800 / 2600 / 7200 / ST, Commodore VIC-20 / C64 / C128 / Amiga, Sinclair Kempston / Interface 2)  
 [1 Player / 2 Player]()  
 
 
@@ -69,11 +69,11 @@ Coming Soon
 
 
 # [Requires LevelShifter] Amstrad CPC (DE9 port)
-[1 Player]() 
+[1 Player / 2 Player]() 
 
 
 # [Requires LevelShifter] MSX (DE9 port)
-[1 Player]() 
+[1 Player / 2 Player]() 
 
 # Others
 Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA  
