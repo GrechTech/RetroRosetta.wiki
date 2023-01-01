@@ -12,3 +12,4 @@
 *  During certain system modes the unit can get warm, ensure the unit is properly ventilated, never left in direct sunlight while in use, is not left near heat exhausts or on top of warm surfaces (Including some consoles) and not left in direct contact with any flammable materials.  
 *  Keep the unit dry and away from moisture.  
 *  Do not use the unit with moist, damp or wet hands or gloves.  
+*  Typically, BlueRetro expects all cables should be plugged into the console during use, if you wish to plug in fewer cables than you have connected (Eg you have 4 cables connected to the RetroRosetta, but you are also using a standard controller with the console, so can only plug 3 in), and you are facing issues, remove the cable and follow the relevant guide for the new pin/jumper setup for your number of connections/players.
