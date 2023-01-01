@@ -4,7 +4,7 @@
 
 **Note:** All cables connected to the RetroRosetta unit should be plugged into the console during use, if you wish to plug in fewer cables than you have connected (Eg you have 4 cables connected to the RetroRosetta, but you are also using a standard controller with the console, so can only plug 3 in), remove the cable and follow the relevant guide for the new pin/jumper setup for your number of connections/players.
 
-** * =  Requires LevelShifter **
+**\* =  Requires LevelShifter**
 
 # USB Power
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems)  
