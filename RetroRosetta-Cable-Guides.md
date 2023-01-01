@@ -7,11 +7,15 @@
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems)  
 [Web](https://github.com/GrechTech/RetroRosetta/wiki/USB-Power-Cable-Setup-Guide)  
 
-# Nintendo 64
-[1 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-1-Player-Cable-Setup-Guide) / 
-[2 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-2-Player-Cable-Setup-Guide) / 
-[3 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-3-Player-Cable-Setup-Guide) / 
-[4 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-4-Player-Cable-Setup-Guide)
+
+# Sony PS1 / PS2
+[Single Port (Emulates one controller or PS1 multitap)](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide)   
+[Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
+
+
+# Wii-Ext (Mini NES/SNES Classic Edition)
+[1 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-1-Player-Cable-Setup-Guide) / 
+[2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-2-Player-Cable-Setup-Guide)
 
 
 # Nintendo GameCube
@@ -21,6 +25,21 @@ Power any system via USB to avoid load on the original console power supply (Com
 [4 Player](https://github.com/GrechTech/RetroRosetta/wiki/NGC-4-Player-Cable-Setup-Guide)
 
 
+# Nintendo 64
+[1 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-1-Player-Cable-Setup-Guide) / 
+[2 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-2-Player-Cable-Setup-Guide) / 
+[3 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-3-Player-Cable-Setup-Guide) / 
+[4 Player](https://github.com/GrechTech/RetroRosetta/wiki/N64-4-Player-Cable-Setup-Guide)
+
+
+# [Requires LevelShifter] SNES / SFC
+Coming Soon  
+
+
+# [Requires LevelShifter] NES / FC
+Coming Soon  
+
+
 # Sega Dreamcast
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-1-Player-Cable-Setup-Guide) / 
 [2 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-2-Player-Cable-Setup-Guide) / 
@@ -28,13 +47,34 @@ Power any system via USB to avoid load on the original console power supply (Com
 [4 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-4-Player-Cable-Setup-Guide)
 
 
-# Wii-Ext (Mini NES/SNES Classic Edition)
-[1 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-1-Player-Cable-Setup-Guide) / 
-[2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-2-Player-Cable-Setup-Guide)
+# [Requires LevelShifter] Sega Saturn
+Coming Soon  
 
-# Sony PS1/PS2
-[Single Port (Emulates one controller or PS1 multitap)](https://github.com/GrechTech/RetroRosetta/wiki/PS-1-Player-Cable-Setup-Guide)   
-[Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
+
+# [Requires LevelShifter] Sega Master System / SG-1000 / SC-3000 / Mark III (DE9 port)
+[1 Player / 2 Player]()  
+
+
+#  [Requires LevelShifter] Sega Mega Drive / Genesis (DE9 port)
+[1 Player / 2 Player]()  
+
+
+# [Requires LevelShifter] Atari Joystick (DE9 port)
+(Atari 400 / 800 / 2600 / 7200 / ST, Commodore VIC-20 / C64 / C128 / Amiga, Sinclair Kempston / Interface 2) 
+[1 Player / 2 Player]()  
+
+
+# [Requires LevelShifter] 3DO (DE9 port)
+[1 Player]()  
+
+
+# [Requires LevelShifter] Amstrad CPC (DE9 port)
+[1 Player]() 
+
+
+# [Requires LevelShifter] MSX (DE9 port)
+[1 Player]() 
 
 # Others
+Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA  
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
