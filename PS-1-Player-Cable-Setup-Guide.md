@@ -1,7 +1,7 @@
 ### **PS Cable assembly**
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
-1. Cut down the red wire and terminate it with insulated tape
+1. Cut down the red wire
 1. Strip 5mm from the remaining wires. 
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
