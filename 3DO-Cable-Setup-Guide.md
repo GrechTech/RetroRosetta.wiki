@@ -56,5 +56,5 @@ NC = No Connection (Leave Disconnected)
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
    1) Connect 3.3V to RetroRosetta to RetroRosetta pin 14A
-   1) Connect A1A to RetroRosetta pin 14B [IO21] 
-   1) Connect B1Y to RetroRosetta pin 4B [IO22]  
+   1) Connect A1A to RetroRosetta pin 14B 
+   1) Connect B1Y to RetroRosetta pin 4B 
