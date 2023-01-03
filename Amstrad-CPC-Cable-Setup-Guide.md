@@ -68,15 +68,15 @@ NC = No Connection (Leave Disconnected)
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
    1) Connect 3.3V to RetroRosetta to RetroRosetta pin 14A
-   1) Connect A1E to RetroRosetta pin 14B [IO27] 
-   1) Connect A3E to RetroRosetta pin 13B [IO26]
-   1) Connect B1E to RetroRosetta pin 4B [IO3] 
-   1) Connect B2E to RetroRosetta pin 8B [IO5]
-   1) Connect B3E to RetroRosetta pin 7B [IO18] 
-   1) Connect B4E to RetroRosetta pin 1B [IO23] 
-   1) [2 Player] Connect A2E to RetroRosetta pin 10B [IO16] 
-   1) [2 Player] Connect A4E to RetroRosetta pin 16B [IO33] 
-   1) [2 Player] Connect C1E to RetroRosetta pin 6B [IO19] 
-   1) [2 Player] Connect C2E to RetroRosetta pin 5B [IO21] 
-   1) [2 Player] Connect C3E to RetroRosetta pin 2B [IO22] 
-   1) [2 Player] Connect C4E to RetroRosetta pin 15B [IO25] 
+   1) Connect A1E to RetroRosetta pin 14B 
+   1) Connect A3E to RetroRosetta pin 13B 
+   1) Connect B1E to RetroRosetta pin 4B 
+   1) Connect B2E to RetroRosetta pin 8B 
+   1) Connect B3E to RetroRosetta pin 7B 
+   1) Connect B4E to RetroRosetta pin 1B 
+   1) [2 Player] Connect A2E to RetroRosetta pin 10B 
+   1) [2 Player] Connect A4E to RetroRosetta pin 16B 
+   1) [2 Player] Connect C1E to RetroRosetta pin 6B 
+   1) [2 Player] Connect C2E to RetroRosetta pin 5B  
+   1) [2 Player] Connect C3E to RetroRosetta pin 2B 
+   1) [2 Player] Connect C4E to RetroRosetta pin 15B  
