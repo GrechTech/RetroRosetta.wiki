@@ -6,7 +6,8 @@ MSX X68000 (J-PC)
 
 Cable Pinout (Looking at cable end)
 
-![](Aspose.Words.510feda2-151e-4b4c-b9c4-31c3c3f7f386.001.png)NC = No Connection (Leave Disconnected)
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)  
+NC = No Connection (Leave Disconnected)
 
 1\. Red - U  
 2\. Black – D  
