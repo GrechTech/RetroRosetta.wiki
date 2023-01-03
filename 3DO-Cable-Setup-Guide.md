@@ -10,15 +10,15 @@ Cable Pinout (Looking at cable end)
 
 NC = No Connection (Leave Disconnected)
 
-1. Red – GND
-2. Black – 5V 
-3. Grey – NC
-4. Orange – NC
-5. Brown - 5V 
-6. Green – NC  
-7. White – CLK
-8. Blue – GND 
-9. Yellow – DIN 
+1\. Red – GND  
+2\. Black – 5V   
+3\. Grey – NC  
+4\. Orange – NC  
+5\. Brown - 5V   
+6\. Green – NC   
+7\. White – CLK  
+8\. Blue – GND  
+9\. Yellow – DIN  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
