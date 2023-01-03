@@ -1,4 +1,6 @@
-# **Genesis![](Aspose.Words.194fb81a-62d7-4b88-9116-6aac897d0b85.001.jpeg)**
+# **Genesis**
+
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.png)
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
@@ -16,7 +18,7 @@
    1) Place a jumper cap across row 2 (A and B)
 ### **
 ### **LevelShifter Pinout**
-![](Aspose.Words.194fb81a-62d7-4b88-9116-6aac897d0b85.002.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LSIO.png)
 
 1. Level Shifter Power config
    1) Place a jumper cap across the B/5V pins of header J6
