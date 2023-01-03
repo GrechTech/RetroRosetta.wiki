@@ -8,7 +8,7 @@ REQUIRES USB POWER
 
 Cable Pinout (Looking at cable end)
 
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)  
 NC = No Connection (Leave Disconnected)  
 
 1/. Red - U  
