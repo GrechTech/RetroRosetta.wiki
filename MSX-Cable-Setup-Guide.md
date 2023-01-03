@@ -8,15 +8,15 @@ Cable Pinout (Looking at cable end)
 
 ![](Aspose.Words.510feda2-151e-4b4c-b9c4-31c3c3f7f386.001.png)NC = No Connection (Leave Disconnected)
 
-1\. Red - U
-2\. Black – D 
-3\. Grey – L
-4\. Orange – R
-5\. Brown – NC [5V]
-6\. Green – Fire  
-7\. White –Alt
-8\. Blue – NC 
-9\. Yellow – GND 
+1\. Red - U  
+2\. Black – D  
+3\. Grey – L  
+4\. Orange – R  
+5\. Brown – NC [5V]  
+6\. Green – Fire   
+7\. White –Alt  
+8\. Blue – NC  
+9\. Yellow – GND  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
