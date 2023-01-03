@@ -8,7 +8,7 @@ Master System
 
 Cable Pinout (Looking at cable end)
 
-![](Aspose.Words.c04a4508-db47-4dc3-a707-f286e5ec3998.001.png)
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
 
 NC = No Connection (Leave Disconnected)
 
