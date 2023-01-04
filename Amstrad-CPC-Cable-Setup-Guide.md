@@ -1,4 +1,4 @@
-Amstrad CPC
+**Put in Parallel_2P_PP mode in firmware**
 
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
