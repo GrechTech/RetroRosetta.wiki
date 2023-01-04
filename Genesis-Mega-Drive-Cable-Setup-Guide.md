@@ -1,9 +1,11 @@
 # **Genesis**
 
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
+
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header 
@@ -16,7 +18,7 @@
    1) Place a jumper cap across row 6 (A and B)
    1) Place a jumper cap across row 5 (A and B)
    1) Place a jumper cap across row 2 (A and B)
-### **
+
 ### **LevelShifter Pinout**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
 
