@@ -4,7 +4,8 @@
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
-Cable Pinout (Looking at cable end)
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
@@ -33,25 +34,6 @@ Cable Pinout (Looking at cable end)
    1) [2 Player] Place a jumper cap on C4A on header J3
    1) [1 Player] Place a jumper cap on A2E on header J1
    1) [1 Player] Place a jumper cap on A4E on header J1
-1. Level Shifter Input wiring [Player 1]
-   1) Connect U1 (Red / Pin 1 of Player 1) to B1Y on header J2
-   1) Connect D1 (Black / Pin 2 of Player 1) to B2Y on header J2
-   1) Connect L1 (Grey / Pin 3 of Player 1) to B3Y on header J2
-   1) Connect R1 (Orange / Pin 4 of Player 1) to B4Y on header J2
-   1) Connect 5V (Brown / Pin 5 of Player 1) to a 5V input pin\* 
-   1) Connect TL1 (Green / Pin 6 of Player 1) to A1Y on header J1
-   1) Connect GND (Blue / Pin 8 of Player 1) to a GND input pin\*\* 
-   1) Connect TR1 (Yellow / Pin 9 of Player 1) to A3Y on header J1
-
-1. Level Shifter Input wiring [Player 2]
-   1) Connect U2 (Red / Pin 1 of Player 2) to C1Y on header J3
-   1) Connect D2 (Black / Pin 2 of Player 2) to C2Y on header J3
-   1) Connect L2 (Grey / Pin 3 of Player 2) to C3Y on header J3
-   1) Connect R2 (Orange / Pin 4 of Player 2) to C4Y on header J3
-   1) Connect 5V (Brown / Pin 5 of Player 2) to a 5V input pin\*
-   1) Connect TL2 (Green / Pin 6 of Player 2) to A2Y on header J1
-   1) Connect GND (Blue / Pin 8 of Player 2) to a GND input pin\*\*
-   1) Connect TR2 (Yellow / Pin 9 of Player 2) to A4Y on header J1
 
 ![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
 
@@ -67,6 +49,24 @@ NC = No Connection (Leave Disconnected)
 8\. Blue – GND  
 9\. Yellow – TR 
 
+1. Level Shifter Input wiring [Player 1]
+   1) Connect U1 (Red / Pin 1 of Player 1) to B1Y on header J2
+   1) Connect D1 (Black / Pin 2 of Player 1) to B2Y on header J2
+   1) Connect L1 (Grey / Pin 3 of Player 1) to B3Y on header J2
+   1) Connect R1 (Orange / Pin 4 of Player 1) to B4Y on header J2
+   1) Connect 5V (Brown / Pin 5 of Player 1) to a 5V input pin\* 
+   1) Connect TL1 (Green / Pin 6 of Player 1) to A1Y on header J1
+   1) Connect GND (Blue / Pin 8 of Player 1) to a GND input pin\*\* 
+   1) Connect TR1 (Yellow / Pin 9 of Player 1) to A3Y on header J1
+1. Level Shifter Input wiring [Player 2]
+   1) Connect U2 (Red / Pin 1 of Player 2) to C1Y on header J3
+   1) Connect D2 (Black / Pin 2 of Player 2) to C2Y on header J3
+   1) Connect L2 (Grey / Pin 3 of Player 2) to C3Y on header J3
+   1) Connect R2 (Orange / Pin 4 of Player 2) to C4Y on header J3
+   1) Connect 5V (Brown / Pin 5 of Player 2) to a 5V input pin\*
+   1) Connect TL2 (Green / Pin 6 of Player 2) to A2Y on header J1
+   1) Connect GND (Blue / Pin 8 of Player 2) to a GND input pin\*\*
+   1) Connect TR2 (Yellow / Pin 9 of Player 2) to A4Y on header J1
 1. Output wiring [Level Shifter to RetroRosetta Core]
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
