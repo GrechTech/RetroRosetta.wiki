@@ -1,23 +1,13 @@
-Atari
+**Put in Parallel_2P_PP mode in web config**
 
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
-Cable Pinout (Looking at cable end)
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
+ 
 
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)  
-NC = No Connection (Leave Disconnected)  
-
-1\. Red - U  
-2\. Black – D   
-3\. Grey – L  
-4\. Orange – R  
-5\. Brown – NC  
-6\. Green – Fire    
-7\. White – NC [5V]  
-8\. Blue – GND   
-9\. Yellow – Alt (Button2)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
@@ -54,6 +44,21 @@ NC = No Connection (Leave Disconnected)
    1) Connect GND (Blue / Pin 8 of Player 1) to a GND input pin\*\* 
    1) Connect Alt1 (Yellow / Pin 9 of Player 1) to A3Y on header J1
 
+### **Cable Pinout (Looking at cable end)**
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+
+NC = No Connection (Leave Disconnected)  
+
+1\. Red - U  
+2\. Black – D   
+3\. Grey – L  
+4\. Orange – R  
+5\. Brown – NC  
+6\. Green – Fire    
+7\. White – NC [5V]  
+8\. Blue – GND   
+9\. Yellow – Alt (Button2)  
+
 1. Level Shifter Input wiring [Player 2]
    1) Connect U2 (Red / Pin 1 of Player 2) to C1Y on header J3
    1) Connect D2 (Black / Pin 2 of Player 2) to C2Y on header J3
@@ -62,7 +67,6 @@ NC = No Connection (Leave Disconnected)
    1) Connect Fire2 (Green / Pin 6 of Player 2) to A2Y on header J1
    1) Connect GND (Blue / Pin 8 of Player 2) to a GND input pin\*\*
    1) Connect Alt2 (Yellow / Pin 9 of Player 2) to A4Y on header J1
-
 1. Output wiring [Level Shifter to RetroRosetta Core]
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
