@@ -6,26 +6,18 @@
 
 REQUIRES USB POWER
 
-Cable Pinout (Looking at cable end)
-
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)  
-NC = No Connection (Leave Disconnected)  
-
-1\. Red - U  
-2\. Black – D   
-3\. Grey – L  
-4\. Orange – R  
-5\. Brown – NC  
-6\. Green – Fire    
-7\. White –Alt  
-8\. Blue – COM1   
-9\. Yellow – COM2  
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 19 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 18 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 17 (A and B) of the RetroRosetta header
+
+### **LevelShifter Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+
 1. Level Shifter Power config
    1) Place a jumper cap across the B/5V pins of header J6
    1) [2 Player] Place a jumper cap across the C/5V pins of header J6
@@ -47,6 +39,20 @@ NC = No Connection (Leave Disconnected)
 1. Level Shifter USB Input wiring [Player 1]
    1) Connect 5V (Red wire of USB Micro cable) to a 5V input pin\*
    1) Connect GND (Yellow / Pin 9 of Player 2) to a GND input pin\*\*
+
+### **Cable Pinout (Looking at cable end)**
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+
+1\. Red - U  
+2\. Black – D   
+3\. Grey – L  
+4\. Orange – R  
+5\. Brown – NC  
+6\. Green – Fire    
+7\. White –Alt  
+8\. Blue – COM1   
+9\. Yellow – COM2  
+
 1. Level Shifter Input wiring [Player 1]
    1) Connect U1 (Red / Pin 1 of Player 1) to B1Y on header J2
    1) Connect D1 (Black / Pin 2 of Player 1) to B2Y on header J2
@@ -63,7 +69,6 @@ NC = No Connection (Leave Disconnected)
    1) Connect Fire2 (Green / Pin 6 of Player 2) to A2Y on header J1
    1) Connect Alt2 (White / Pin 7 of Player 2) to A3Y on header J1
    1) Connect GND (**Yellow / Pin 9** of Player 2) to a GND output pin\*\*
-
 1. Output wiring [Level Shifter to RetroRosetta Core]
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
