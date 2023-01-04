@@ -1,24 +1,9 @@
-3DO
-
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
-Cable Pinout (Looking at cable end)
-
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
-
-NC = No Connection (Leave Disconnected)
-
-1\. Red – GND  
-2\. Black – 5V   
-3\. Grey – NC  
-4\. Orange – NC  
-5\. Brown - 5V   
-6\. Green – NC   
-7\. White – CLK  
-8\. Blue – GND  
-9\. Yellow – DIN  
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
@@ -28,6 +13,10 @@ NC = No Connection (Leave Disconnected)
    1) Place a jumper cap across row 16 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 15 (A and B) of the RetroRosetta header
    1) Place a jumper cap across pins 6B and 7B of the RetroRosetta header
+
+### **LevelShifter Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+
 1. Level Shifter Power config
    1) Place a jumper cap across the B/3V3 pins of header J6
 1. Level Shifter IO config
@@ -52,6 +41,23 @@ NC = No Connection (Leave Disconnected)
    1) Connect CLK (White / Pin 7 of Player 1) to B1A on header J2
    1) Connect GND (Blue / Pin 8 of Player 1) to a GND input pin\*\* 
    1) Connect DIN (Yellow / Pin 9 of Player 1) to A1Y on header J1
+
+## **Cable Pinout (Looking at cable end)**
+
+![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+
+NC = No Connection (Leave Disconnected)
+
+1\. Red – GND  
+2\. Black – 5V   
+3\. Grey – NC  
+4\. Orange – NC  
+5\. Brown - 5V   
+6\. Green – NC   
+7\. White – CLK  
+8\. Blue – GND  
+9\. Yellow – DIN  
+
 1. Output wiring [Level Shifter to RetroRosetta Core]
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
