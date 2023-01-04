@@ -1,4 +1,4 @@
-MSX X68000 (J-PC)
+**Put in Parallel_2P_PP mode in web config**
 
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
