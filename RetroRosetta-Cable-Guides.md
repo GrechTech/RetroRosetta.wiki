@@ -1,4 +1,4 @@
-**Always follow the guidance given in [the Precautions and Warnings section](https://github.com/GrechTech/RetroRosetta/wiki/Precautions-and-Warnings) before rewiring the unit**
+**Follow the guidance given in [the Precautions and Warnings section](https://github.com/GrechTech/RetroRosetta/wiki/Precautions-and-Warnings) before rewiring the unit**
 
 [Pin Diagram](https://raw.githubusercontent.com/GrechTech/RetroRosetta/9f959ebe17d28a3aa67b8f5e2d94552b44ad8d74/Documenation/Setup/Diagrams/IO.svg)
 
