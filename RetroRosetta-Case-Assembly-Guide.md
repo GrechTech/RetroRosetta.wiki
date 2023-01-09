@@ -12,7 +12,7 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 
 4 x M2.5 \* 2mm white plastic spacers (Unthreaded smooth)
 
-8 x M2.5 \* 0.5mm white plastic spacers (Unthreaded smooth)
+4 x M2.5 \* 1mm white plastic spacers (Unthreaded smooth)
 
 2x Main acrylic case sheet
 
@@ -25,7 +25,7 @@ PH00 screwdriver
 ## **Instructions**
 1. Connect all cables and jumper caps to your PCB according to the cable instructions for your system
 1. Place the four 25mm long bolts into the four holes marked on one of the plastic case sheets. The matte side of the sheet should face towards the head of the bolts.
-1. Place 8 x 0.5mm spacers thick plastic spacers (two on each bolt)
+1. Place 4 x 1mm spacers thick plastic spacers
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Case/Case1.png)
 1. Screw in the 25mm threaded hex spacer onto each bolt until fully tightened
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Case/Case2.png)
