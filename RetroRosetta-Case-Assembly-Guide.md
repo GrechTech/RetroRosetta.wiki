@@ -2,11 +2,9 @@
 NOTE: Please be careful with the case shell before fitting, and avoid flexing any parts, including the button tabs, until after the case is fitted to the shell. 
 
 ## **Parts**
-8 x M2.5 hex nuts
+4 x M2.5 hex nuts
 
 4 x M2.5 \* 35mm bolts
-
-4 x M2.5 \* 12mm bolts
 
 4 x M2.5 \* 25mm white plastic spacers (Threaded hex)
 
@@ -15,8 +13,6 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 4 x M2.5 \* 1mm white plastic spacers (Unthreaded smooth)
 
 2x Main acrylic case sheet
-
-2 x Cable grip acrylic case
 
 ## **Recommended tools**
 PH00 screwdriver
@@ -34,7 +30,7 @@ PH00 screwdriver
 1. [Optional] – It may help to temporarily add nuts to secure the PCB in place for the following steps
 1. Insert the 15mm long bolts into the holes shown and place the cables between the bolts
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Case/Case4.png)
-1. Add the cable grip acrylic piece to the bolts over the cables as shown
+1. If using a 2021 case, add the cable grip acrylic piece to the bolts over the cables as shown
 1. Use M2.5 nuts to lightly secure the grip in place
 1. Repeat steps 6 to 8 for the 2nd grip if 2 to 4 cables are used
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Case/Case5.png)
