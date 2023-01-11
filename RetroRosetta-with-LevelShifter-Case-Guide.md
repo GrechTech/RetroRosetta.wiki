@@ -37,7 +37,7 @@ PH00 screwdriver
 1. Add the LevelShifter case, routing the wires through the centre opening
 1. Add the 15mm black spacer onto each bolt
 1. Place the RetroRosetta case onto the bolts
-1. If the RetroRosetta case is a 2021 model, add a spacer onto the bolt that has no tab
+1. If the RetroRosetta case is a 2022 model, add a spacer onto the bolt that has no tab
 
 1. Connect the cables from the LevelShifter PCB to the RetroRosetta PCB [by continuing the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
