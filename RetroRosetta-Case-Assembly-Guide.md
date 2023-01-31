@@ -1,5 +1,7 @@
 **If using a LevelShifter, see here:** [RetroRosetta with LevelShifter Case Assembly Guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-with-LevelShifter-Case-Guide)
 
+For 2022 model cases, see here: ** [RetroRosetta 2022 Case Assembly Guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Case-Assembly-Guide-2022)
+
 # **Basic Case Assembly**
 NOTE: Please be careful with the case shell before fitting, and avoid flexing any parts, including the button tabs, until after the case is fitted to the shell. 
 
