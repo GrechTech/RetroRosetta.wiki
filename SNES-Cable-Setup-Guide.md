@@ -1,22 +1,9 @@
-SNES / SFC
-
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
-## Cable Pinout (Looking at cable end)
-Credit to “Author: User:Ewok” of consolemods.org for the pinout diagram.
 
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/SNES.png)
-
-NC = No Connection (Leave Disconnected)
-
-1. Green (OEM: White) – 5V
-1. Yellow – Clock 
-1. White (OEM: Orange) – Latch
-1. Red – Data
-1. NC
-1. NC
-1. Black (OEM: Brown) – Ground
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
@@ -27,6 +14,10 @@ NC = No Connection (Leave Disconnected)
    1) Place a jumper cap across row 5 (A and B) of the RetroRosetta header
    1) [1 Player Only] Place a jumper cap across row 2 (A and B) of the RetroRosetta header
    1) [1 Player Only] Place a jumper cap across row 7 (A and B) of the RetroRosetta header
+
+### **LevelShifter Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+
 1. Level Shifter Power config
    1) Place a jumper cap across the B/3V3 pins of header J6
 1. Level Shifter IO config
@@ -43,6 +34,22 @@ NC = No Connection (Leave Disconnected)
    1) Place a jumper cap on B4A on header J1
    1) [1 Player Only] Place a jumper cap on A2A on header J3
    1) [1 Player Only] Place a jumper cap on B3A on header J3
+
+## Cable Pinout (Looking at cable end)
+Credit to “Author: User:Ewok” of consolemods.org for the pinout diagram.
+
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/SNES.png)
+
+NC = No Connection (Leave Disconnected)
+
+1\. Green (OEM: White) – 5V  
+2\. Yellow – Clock  
+3\. White (OEM: Orange) – Latch  
+4\. Red – Data  
+5\. NC  
+6\. NC  
+7\. Black (OEM: Brown) – Ground  
+
 1. Level Shifter Input wiring [Player 1]
    1) Connect 5V (Green / Pin 1 of Player 1) to a 5V input pin\*
    1) Connect Clock1 (Yellow / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J1
