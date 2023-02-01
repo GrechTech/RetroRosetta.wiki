@@ -1,20 +1,9 @@
-NES
-
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
-## Cable Pinout (Looking at cable end)
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/NES.png)
 
-NC = No Connection (Leave Disconnected)
-
-1. Brown – Ground
-1. Red – Clock 
-1. Orange – Latch
-1. Yellow – Data
-1. NC
-1. NC
-1. White – 5V
+### **RetroRosetta Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
@@ -25,6 +14,10 @@ NC = No Connection (Leave Disconnected)
    1) Place a jumper cap across row 5 (A and B) of the RetroRosetta header
    1) [1 Player Only] Place a jumper cap across row 2 (A and B) of the RetroRosetta header
    1) [1 Player Only] Place a jumper cap across row 7 (A and B) of the RetroRosetta header
+
+### **LevelShifter Pinout**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+
 1. Level Shifter Power config
    1) Place a jumper cap across the B/3V3 pins of header J6
 1. Level Shifter IO config
@@ -41,6 +34,20 @@ NC = No Connection (Leave Disconnected)
    1) Place a jumper cap on B4A on header J1
    1) [1 Player Only] Place a jumper cap on A2A on header J3
    1) [1 Player Only] Place a jumper cap on B3A on header J3
+
+## Cable Pinout (Looking at cable end)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/NES.png)
+
+NC = No Connection (Leave Disconnected)
+
+1\. Brown – Ground
+2\. Red – Clock 
+3\. Orange – Latch
+4\. Yellow – Data
+5\. NC
+6\. NC
+7\. White – 5V
+
 1. Level Shifter Input wiring [Player 1]
    1) Connect GND (Brown / Pin 1 of Player 1) to a GND input pin\*\* 
    1) Connect Clock1 (Yellow/Red / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J1
