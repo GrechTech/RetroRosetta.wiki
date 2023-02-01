@@ -48,6 +48,8 @@ NC = No Connection (Leave Disconnected)
 6\. NC  
 7\. White – 5V  
 
+NOTE: For NTSC only setups, the Resistor PCB can be ignored entirely, with all connections direct from the cable to the board  
+
 1. Level Shifter Input wiring [Player 1]
    1) Connect GND (Brown / Pin 1 of Player 1) to a GND input pin\*\* 
    1) Connect Clock1 (Yellow/Red / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J1
