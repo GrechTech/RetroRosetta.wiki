@@ -34,12 +34,10 @@ Power any system via USB to avoid load on the original console power supply (Com
 
 
 # SNES / SFC * 
-Coming Soon  
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/SNES-Cable-Setup-Guide)   
 
-
-# NES / FC *
-Coming Soon  
-
+# NES *
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/NES-Cable-Setup-Guide)    
 
 # Sega Dreamcast
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-1-Player-Cable-Setup-Guide) / 
