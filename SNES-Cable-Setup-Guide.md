@@ -6,7 +6,7 @@ SNES / SFC
 ## Cable Pinout (Looking at cable end)
 Credit to “Author: User:Ewok” of consolemods.org for the pinout diagram.
 
-![](Aspose.Words.cf0ce115-a0dc-4d8a-b42a-6041c619d5bb.001.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/SNES.png)
 
 NC = No Connection (Leave Disconnected)
 
