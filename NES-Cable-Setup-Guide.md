@@ -4,7 +4,7 @@ NES
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 ## Cable Pinout (Looking at cable end)
-![](Aspose.Words.c3c5d9da-4c91-422f-8da4-6c32ea137f96.001.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/NES.png)
 
 NC = No Connection (Leave Disconnected)
 
