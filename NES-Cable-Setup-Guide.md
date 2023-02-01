@@ -40,13 +40,13 @@
 
 NC = No Connection (Leave Disconnected)
 
-1\. Brown – Ground
-2\. Red – Clock 
-3\. Orange – Latch
-4\. Yellow – Data
-5\. NC
-6\. NC
-7\. White – 5V
+1\. Brown – Ground  
+2\. Red – Clock  
+3\. Orange – Latch  
+4\. Yellow – Data  
+5\. NC  
+6\. NC  
+7\. White – 5V  
 
 1. Level Shifter Input wiring [Player 1]
    1) Connect GND (Brown / Pin 1 of Player 1) to a GND input pin\*\* 
