@@ -14,6 +14,9 @@ Power any system via USB to avoid load on the original console power supply (Com
 [Dual Port (Emulates two controllers or PS1 multitaps)](https://github.com/GrechTech/RetroRosetta/wiki/PS-2-Player-Cable-Setup-Guide)  
 
 
+***
+
+
 # Wii-Ext (Mini NES/SNES Classic Edition)
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-1-Player-Cable-Setup-Guide) / 
 [2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Wii-2-Player-Cable-Setup-Guide)
@@ -39,6 +42,10 @@ Power any system via USB to avoid load on the original console power supply (Com
 # NES *
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/NES-Cable-Setup-Guide)    
 
+
+***
+
+
 # Sega Dreamcast
 [1 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-1-Player-Cable-Setup-Guide) / 
 [2 Player](https://github.com/GrechTech/RetroRosetta/wiki/DC-2-Player-Cable-Setup-Guide) / 
@@ -49,13 +56,14 @@ Power any system via USB to avoid load on the original console power supply (Com
 # Sega Saturn * 
 Coming Soon  
 
+# Sega Mega Drive / Genesis (DE9 port) * 
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Genesis-Mega-Drive-Cable-Setup-Guide)  
 
 # Sega Master System / SG-1000 / SC-3000 / Mk3 (DE9 port) * 
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Master-System-Cable-Setup-Guide)  
 
 
-# Sega Mega Drive / Genesis (DE9 port) * 
-[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Genesis-Mega-Drive-Cable-Setup-Guide)  
+***
 
 
 # Atari Joystick (DE9 port) * 
@@ -70,10 +78,9 @@ Coming Soon
 # Amstrad CPC (DE9 port) * 
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Amstrad-CPC-Cable-Setup-Guide) 
 
-
 # MSX (DE9 port) * 
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/MSX-Cable-Setup-Guide) 
 
 # Others
-Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA *  
+Coming this year: Sinclair +2/+3, PCFX, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA *  
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
