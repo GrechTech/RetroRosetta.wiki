@@ -1,7 +1,3 @@
-\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
-
-\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
-
 ### **RetroRosetta Pinout**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
@@ -51,6 +47,8 @@ NC = No Connection (Leave Disconnected)
 7\. Black (OEM: Brown) – Ground  
 
 NOTE: For NTSC only setups, the Resistor PCB can be ignored entirely, with all connections direct from the cable to the board  
+5V input pins are on the side of header J6 that is towards the centre of the LevelShifter PCB
+GND input pins are on the side of header J6 that is towards the edge of the PCB
 
 1. Level Shifter Input wiring [Player 1]
    1) Connect 5V (Green / Pin 1 of Player 1) to a 5V input pin\*
