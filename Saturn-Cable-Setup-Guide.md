@@ -51,6 +51,9 @@ Requires system to be set in Web Config
    1) [1 Player Only] Place a jumper cap on D4A on header J1
 ### **Cable Pinout (Looking at cable end)**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Saturn.png)
+\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
+
+\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)  
 
 1) Black – 5V
 1) White – U 
