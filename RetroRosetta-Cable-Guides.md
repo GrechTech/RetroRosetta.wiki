@@ -54,7 +54,7 @@ Power any system via USB to avoid load on the original console power supply (Com
 
 
 # Sega Saturn * 
-Coming Soon  
+[1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Saturn-Cable-Setup-Guide)
 
 # Sega Mega Drive / Genesis (DE9 port) * 
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/Genesis-Mega-Drive-Cable-Setup-Guide)  
