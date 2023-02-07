@@ -50,7 +50,7 @@ Requires system to be set in Web Config
    1) [1 Player Only] Place a jumper cap on D3A on header J1
    1) [1 Player Only] Place a jumper cap on D4A on header J1
 ### **Cable Pinout (Looking at cable end)**
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/Saturn.png)
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Saturn.png)
 
 1) Black – 5V
 1) White – U 
