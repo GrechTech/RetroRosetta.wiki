@@ -32,9 +32,9 @@
    1) [1 Player] Place a jumper cap on A4E on header J1
 
 ![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
-\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
+\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
 
-\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
+\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)  
 
 NC = No Connection (Leave Disconnected)
 
