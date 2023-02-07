@@ -1,9 +1,5 @@
 **Put in Parallel_2P_PP mode in web config**
 
-\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
-
-\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
-
 ### **RetroRosetta Pinout**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
@@ -43,6 +39,10 @@
 Cable Pinout (Looking at cable end)
 
 ![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)  
+\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
+
+\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)  
+
 NC = No Connection (Leave Disconnected)
 
 1\. Red - U  
