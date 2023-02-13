@@ -28,7 +28,7 @@ PH00 screwdriver
 
 
 1. Place 4 bolts on the table
-1. Place acrylic sheet on 4 bolts with glossy side facing the heads of the bolts
+1. Place acrylic sheet on 4 bolts with textured side facing the heads of the bolts
 1. Add a 2mm spacer onto each bolt
 1. Add the LevelShifter PCB onto the 4 bolts atop the spacers and bottom sheet
 
