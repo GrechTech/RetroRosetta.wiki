@@ -34,7 +34,7 @@
    1) [1 Player] Place a jumper cap on A4E on header J1
 1. Level Shifter USB Input wiring [Player 1]
    1) Connect 5V (Red wire of USB Micro cable) to a 5V input pin\*
-   1) Connect GND (Yellow / Pin 9 of Player 2) to a GND input pin\*\*
+   1) Connect GND (White wire of USB Micro cable) to a GND input pin\*\*
 1. Level Shifter Input wiring [Player 1]
    1) Connect U1 (Red / Pin 1 of Player 1) to B1Y on header J2
    1) Connect D1 (Black / Pin 2 of Player 1) to B2Y on header J2
