@@ -62,7 +62,7 @@ GND input pins are on the side of header J6 that is towards the edge of the PCB
    1) Connect 5V (White / Pin 7 of Player 2) to a 5V input pin\*
 
 1. Output wiring [Level Shifter to RetroRosetta Core]
-   1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
+   1) Connect GND of LevelShifter\*\* to RetroRosetta pin 17A
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
    1) Connect 3.3V of LevelShifter to RetroRosetta pin 14A
    1) Connect A1A to RetroRosetta pin 6B [IO19]
