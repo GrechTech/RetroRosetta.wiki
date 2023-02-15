@@ -36,13 +36,13 @@
 
 NC = No Connection (Leave Disconnected)
 
-1\. Brown – Ground  
-2\. Red – Clock  
-3\. Orange – Latch  
-4\. Yellow – Data  
+1\. White – Ground  
+2\. Green – Clock  
+3\. Yellow – Latch  
+4\. Black – Data  
 5\. NC  
 6\. NC  
-7\. White – 5V  
+7\. Red – 5V  
 
 NOTE: For NTSC only setups, the Resistor PCB can be ignored entirely, with all connections direct from the cable to the board  
 5V input pins are on the side of header J6 that is towards the centre of the LevelShifter PCB  
