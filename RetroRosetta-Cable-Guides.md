@@ -2,7 +2,7 @@
 
 [Pin Diagram](https://raw.githubusercontent.com/GrechTech/RetroRosetta/9f959ebe17d28a3aa67b8f5e2d94552b44ad8d74/Documenation/Setup/Diagrams/IO.svg)
 
-**\* =  Requires LevelShifter**
+**\*  Requires LevelShifter**
 
 # USB Power
 Power any system via USB to avoid load on the original console power supply (Completely optional, for ageing systems)  
