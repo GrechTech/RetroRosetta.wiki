@@ -35,7 +35,7 @@
    1) Connect 5V (Red wire of USB Micro cable) to a 5V input pin\*
    1) Connect GND (Yellow / Pin 9 of Player 2) to a GND input pin\*\*
 
-Cable Pinout (Looking at cable end)
+### **Cable Pinout (Looking at cable end)**
 
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/DE9.png">
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
