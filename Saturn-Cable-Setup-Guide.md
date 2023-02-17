@@ -1,6 +1,3 @@
-**Saturn**
-
-
 ### **RetroRosetta Pinout**
 
 <img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
@@ -106,7 +103,3 @@
    1) [2 Player] Connect A2A to RetroRosetta pin 16B 
    1) [2 Player] Connect C3A to RetroRosetta pin 15B 
    1) [2 Player] Connect C4A to RetroRosetta pin 2B 
-1. Software Config
-   1) Follow general BlueRetro instructions to connect to the Web Config 
-   1) Go to Advance Config
-   1) Set System from AUTO to Saturn
