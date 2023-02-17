@@ -4,8 +4,9 @@
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
+
+<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 ### **RetroRosetta Pinout**
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
@@ -46,7 +47,7 @@
 
 ## **Cable Pinout (Looking at cable end)**
 
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+<img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/DE9.png">
 
 NC = No Connection (Leave Disconnected)
 
