@@ -1,5 +1,5 @@
 ### **RetroRosetta Pinout**
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
+<img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
@@ -34,7 +34,7 @@
 ## Cable Pinout (Looking at cable end)
 Credit to “Author: User:Ewok” of consolemods.org for the pinout diagram.
 
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/SNES.png)
+<img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/SNES.png">
 
 NC = No Connection (Leave Disconnected)
 
