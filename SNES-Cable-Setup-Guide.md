@@ -11,8 +11,9 @@
    1) [1 Player Only] Place a jumper cap across row 2 (A and B) of the RetroRosetta header
    1) [1 Player Only] Place a jumper cap across row 7 (A and B) of the RetroRosetta header
 
-### **LevelShifter Pinout**
+
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+### **LevelShifter Pinout**
 
 1. Level Shifter Power config
    1) Place a jumper cap across the B/3V3 pins of header J6
