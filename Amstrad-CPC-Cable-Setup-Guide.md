@@ -3,7 +3,7 @@
 REQUIRES USB POWER
 
 ### **RetroRosetta Pinout**
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
+<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
@@ -11,8 +11,9 @@ REQUIRES USB POWER
    1) Place a jumper cap across row 18 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 17 (A and B) of the RetroRosetta header
 
-### **LevelShifter Pinout**
+
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/LSIO.png)
+### **LevelShifter Pinout**
 
 1. Level Shifter Power config
    1) Place a jumper cap across the B/5V pins of header J6
@@ -37,7 +38,7 @@ REQUIRES USB POWER
    1) Connect GND (Yellow / Pin 9 of Player 2) to a GND input pin\*\*
 
 ### **Cable Pinout (Looking at cable end)**
-![](https://raw.githubusercontent.com/GrechTech/RetroRosetta/main/Wiki/DE9.png)
+<img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/DE9.png">
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)  
