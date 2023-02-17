@@ -1,9 +1,7 @@
 **Put in Parallel_2P_PP mode in web config**
 
 ### **RetroRosetta Pinout**
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
-
-
+<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
