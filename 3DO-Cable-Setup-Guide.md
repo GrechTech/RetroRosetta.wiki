@@ -4,9 +4,9 @@
 
 \*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
-
-<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 ### **RetroRosetta Pinout**
+<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
+
 
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header
