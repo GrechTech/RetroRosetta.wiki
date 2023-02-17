@@ -13,3 +13,8 @@
 1. Connect the black wire of the USB cable to Pin 20C, or any other free ground pin
 
 Valid ground pins are: 2A, 3A, 5A, 6A, 9A, 10A, 11A, 15A, 16A, 17A, 18A, 19A, 20C
+
+## **USB Power connection guide (LevelShifter Models)**
+1. Disconnect all 5V power pins from the Player 1 and if applicable Player 2 cable adaptors from the 5V input pins of the LevelShifter PCB. 
+1. Connect the red wire of the USB cable to a 5V power input pin on the LevelShifter PCB
+1. Connect the black wire of the USB cable to a Ground pin on the LevelShifter PCB
