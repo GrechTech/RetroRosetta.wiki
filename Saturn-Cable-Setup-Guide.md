@@ -1,9 +1,5 @@
-# ![](Aspose.Words.79935bd9-d95e-407f-809d-0d7d93b3d26d.001.jpeg)**Saturn**
-\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
+**Saturn**
 
-\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
-
-Requires system to be set in Web Config
 
 ### **RetroRosetta Pinout**
 
@@ -52,6 +48,9 @@ Requires system to be set in Web Config
    1) [1 Player Only] Place a jumper cap on D3A on header J1
    1) [1 Player Only] Place a jumper cap on D4A on header J1
 ### **Cable Pinout (Looking at cable end)**
+\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
+
+\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Saturn.png">
 
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
