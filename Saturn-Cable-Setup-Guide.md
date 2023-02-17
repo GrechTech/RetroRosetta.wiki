@@ -9,7 +9,7 @@ Requires system to be set in Web Config
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg)  
 
 1. RetroRosetta config
-   1) Place a jumper cap across row 20 (B and C) of the RetroRosetta header 
+   1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header 
    1) Place a jumper cap across row 19 (A and B) 
    1) Place a jumper cap across row 17 (A and B) 
 1. [1 Player Only] RetroRosetta config
