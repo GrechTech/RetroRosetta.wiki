@@ -4,9 +4,9 @@
 1. Isolate the inner wires from the cable and strip 5mm from each wire
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
-## **USB power connection diagram**
+## **USB power connection diagram (Non-LevelShifter Models)**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/USB_Power.png)
-## **USB Power connection guide**
+## **USB Power connection guide (Non-LevelShifter Models)**
 1. [IMPORTANT] Unplug any wires from the system on the pins indicated with an X
 1. If a wire is already connected to 19D, unplug it
 1. Connect the red wire of the USB cable to pin 19D
