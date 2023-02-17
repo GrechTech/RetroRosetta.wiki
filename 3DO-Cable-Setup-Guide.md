@@ -1,11 +1,9 @@
 **Put in Parallel_2P_PP mode in web config**
 
-\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
 
-\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
 ### **RetroRosetta Pinout**
-<img align="left" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
+<img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
 
 
 1. RetroRosetta config
@@ -46,6 +44,10 @@
    1) Connect DIN (Yellow / Pin 9 of Player 1) to A1Y on header J1
 
 ## **Cable Pinout (Looking at cable end)**
+
+\*(5V input pins are on the side of header J6 that is towards the centre of the PCB)
+
+\*\*(GND input pins are on the side of header J6 that is towards the edge of the PCB)
 
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/DE9.png">
 
