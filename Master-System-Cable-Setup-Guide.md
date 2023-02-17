@@ -31,6 +31,8 @@
    1) [2 Player] Place a jumper cap on C4A on header J3
    1) [1 Player] Place a jumper cap on A2E on header J1
    1) [1 Player] Place a jumper cap on A4E on header J1
+### **Cable Pinout (Looking at cable end)**
+
 
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/DE9.png">
 \*(5V input pins are on the side of header J6 that is towards the centre of the PCB)  
