@@ -1,6 +1,6 @@
 ### **RetroRosetta Pinout**
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/RRIO.jpeg">
-
+ 2x NES Cables + 1x DA15 Famicom cable
 1. RetroRosetta config
    1) Place a jumper cap across row 20 (A and B) of the RetroRosetta header
    1) Place a jumper cap across row 19 (A and B) of the RetroRosetta header
