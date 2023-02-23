@@ -24,6 +24,7 @@
 ***
 
 # Pairing
+More information for other supported controllers available here: https://github.com/darthcloud/BlueRetro/wiki/Controller-pairing-guide
 
 ## PS4 & PS5
 ### First pairing
