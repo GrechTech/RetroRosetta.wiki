@@ -38,20 +38,19 @@ NC = No Connection (Leave Disconnected)
 6\. NC  
 7\. Red – 5V  
 
-NOTE: For NTSC only setups, the Resistor PCB can be ignored entirely, with all connections direct from the cable to the board  
 \* 5V input pins are on the side of header J6 that is towards the centre of the LevelShifter PCB  
 \*\* GND input pins are on the side of header J6 that is towards the edge of the PCB  
 
 1. Level Shifter Input wiring [Player 1]
    1) Connect GND (White / Pin 1 of Player 1) to a GND input pin\*\* 
-   1) Connect Clock1 (Green  / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J1
-   1) Connect Latch1 (Yellow / Pin 3 of Player 1) to the Resistor PCB, then to B1A on header J2
+   1) Connect Clock1 (Green  / Pin 2 of Player 1) to B2A on header J1
+   1) Connect Latch1 (Yellow / Pin 3 of Player 1) to B1A on header J2
    1) Connect Data1 (Black  / Pin 4 of Player 1) to A1Y on header J2
    1) Connect 5V (Red / Pin 7 of Player 1) to a 5V input pin\*
 
 1. Level Shifter Input wiring [Player 2]
    1) Connect GND (White / Pin 1 of Player 2) to a GND input pin\*\* 
-   1) Connect Clock2 (Green / Pin 2 of Player 2) to the Resistor PCB, then to B3A on header J1
+   1) Connect Clock2 (Green / Pin 2 of Player 2) to B3A on header J1
    1) Connect Data2 (Black / Pin 4 of Player 2) to A2Y on header J2
    1) Connect 5V (Red / Pin 7 of Player 2) to a 5V input pin\*
 
