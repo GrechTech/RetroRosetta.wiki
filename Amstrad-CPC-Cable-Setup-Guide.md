@@ -72,7 +72,6 @@ REQUIRES USB POWER
 1. Output wiring [Level Shifter to RetroRosetta Core]
    1) Connect GND of LevelShifter\*\* to RetroRosetta pin 20C
    1) Connect 5V of LevelShifter\* to RetroRosetta pin 19D
-   1) Connect 3.3V to RetroRosetta to RetroRosetta pin 14A
    1) Connect A1E to RetroRosetta pin 14B 
    1) Connect A3E to RetroRosetta pin 13B 
    1) Connect B1E to RetroRosetta pin 4B 
