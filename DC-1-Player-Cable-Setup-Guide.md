@@ -5,6 +5,7 @@
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
 ## **Dreamcast 1 Player connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/DC.png)
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Dreamcast_1P.png)
 ## **Dreamcast 1 Player connection guide**
 1. Place the jumper caps on rows 1, 4, 7, 8, 13, 14, 15, 16, 17, 18, 19, 20
