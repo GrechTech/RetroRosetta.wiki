@@ -2,23 +2,27 @@
 NOTE: Please be careful with the case shell before fitting, and avoid flexing any parts, including the button tabs, until after the case is fitted to the shell. 
 
 ## **Parts**
-[1] 4 x M2.5 hex nuts
+[1] 4 x hex nuts (M2.5)
 
-[2] 4 x M2.5 \* 60mm bolts
+[2] 4 x 60 mm bolts (M2.5)
 
-[3] 4 x M2.5 \* 25mm white plastic spacers (Threaded hex)
+[3] 4 x 25 mm hex white plastic spacers (M2.5 - Threaded)
 
-[4] 4 x M2.5 \* 15mm black plastic spacers (Unthreaded smooth)
+[4] 4 x 15 mm black plastic spacers (M2.5 - Unthreaded)
 
-[5] x M2.5 \* 2mm white plastic spacers (Unthreaded smooth)
+[5] 4 x 2 mm white plastic spacers (M2.5 - Unthreaded)
 
-[6] 4 x M2.5 \* 1mm white plastic spacers (Unthreaded smooth)
+[6] 4 x 1 mm white plastic spacers (M2.5 - Unthreaded)
 
 [7] 2x Case sheet
 
 [8] 1x RetroRosetta case
 
 [9] 1x LevelShifter case
+
+[10] LevelShifter PCB
+
+[11] RetroRosetta PCB
 
 ## **Recommended tools**
 PH00 screwdriver
@@ -27,22 +31,20 @@ PH00 screwdriver
 ## **Instructions**
 
 
-1. Place 4 bolts on the table
-1. Place acrylic sheet on 4 bolts with textured side facing the heads of the bolts
-1. Add a 2mm spacer onto each bolt
-1. Add the LevelShifter PCB onto the 4 bolts atop the spacers and bottom sheet
+1. Place 4x  M2.5 \* 60mm bolts [1] on the table
+1. Place a case sheet [7] on the 4 bolts [1] with textured side facing the heads of the bolts
+1. Add a white 2mm spacer [5] onto each bolt [1]
+1. Add the LevelShifter PCB [10] onto the 4 bolts with [1] atop the spacers [5] and bottom sheet [7], with the male pins facing upwards
 
 1. Connect the cables for the LevelShifter for your system - But don't connect the cables to the RetroRosetta board yet [with the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
-1. Add the LevelShifter case, routing the wires through the centre opening
-1. Add the 15mm black spacer onto each bolt
-1. Place the RetroRosetta case onto the bolts
-1. If the RetroRosetta case is a 2022 model, add a spacer onto the bolt that has no tab
+1. Add the LevelShifter case [9], routing the wires through the centre opening
+1. Add the 15mm black spacer [4] onto each bolt [1]
+1. Place the RetroRosetta case [8] onto the bolts [1]
+1. Connect the cables from the LevelShifter PCB [10] to the RetroRosetta PCB [11] [by continuing the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
-1. Connect the cables from the LevelShifter PCB to the RetroRosetta PCB [by continuing the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
-
-1. Slide the RetroRosetta PCB onto the bolts, routing the cables through the large gaps next to the antenna and behind the board
-1. Add 2mm spacers onto each bolt
+1. Slide the RetroRosetta PCB [11] onto the bolts, with the male pins again facing upwards, routing the cables through the gaps besides and behind the board
+1. Add 2mm spacers [5] onto each bolt
 1. Add the 25mm white plastic spacer onto each bolt and tighten fully
 1. Route the external cables through the Player 1 and Player 2 holes in the RetroRosetta case
 1. Add the 2nd acrlylic sheet on top with the matte side facing up
