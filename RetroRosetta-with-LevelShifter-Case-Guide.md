@@ -11,7 +11,7 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 
 [3] 4 x 15 mm black plastic spacers (M2.5 - Unthreaded)
 
-[4] 2x Case sheet
+[4] 2 x Case sheet
 
 [5] 4 x 60 mm bolts (M2.5)
 
