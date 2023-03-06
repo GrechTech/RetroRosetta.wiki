@@ -31,22 +31,22 @@ PH00 screwdriver
 ## **Instructions**
 
 
-1. Place 4x  M2.5 \* 60mm bolts [1] on the table
-1. Place a case sheet [7] on the 4 bolts [1] with textured side facing the heads of the bolts
-1. Add a white 2mm spacer [5] onto each bolt [1]
-1. Add the LevelShifter PCB [10] onto the 4 bolts with [1] atop the spacers [5] and bottom sheet [7], with the male pins facing upwards
+1. Place 4x  M2.5 \* 60mm bolts [2] on the table
+1. Place a case sheet [7] on the 4 bolts [2] with textured side facing the heads of the bolts
+1. Add a white 2mm spacer [5] onto each bolt [2]
+1. Add the LevelShifter PCB [10] onto the 4 bolts [2] with atop the spacers [5] and bottom sheet [7], with the male pins facing upwards
 
 1. Connect the cables for the LevelShifter for your system - But don't connect the cables to the RetroRosetta board yet [with the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
 1. Add the LevelShifter case [9], routing the wires through the centre opening
-1. Add the 15mm black spacer [4] onto each bolt [1]
-1. Place the RetroRosetta case [8] onto the bolts [1]
+1. Add the 15mm black spacer [4] onto each bolt [2]
+1. Place the RetroRosetta case [8] onto the bolts [2]
 1. Connect the cables from the LevelShifter PCB [10] to the RetroRosetta PCB [11] [by continuing the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
 1. Slide the RetroRosetta PCB [11] onto the bolts, with the male pins again facing upwards, routing the cables through the gaps besides and behind the board
 1. Add 2mm spacers [5] onto each bolt
-1. Add the 25mm white plastic spacer onto each bolt and tighten fully
+1. Add the 25mm white plastic spacer [3] onto each bolt and tighten fully
 1. Route the external cables through the Player 1 and Player 2 holes in the RetroRosetta case
-1. Add the 2nd acrlylic sheet on top with the matte side facing up
-1. Add a nut onto each bolt and tighten fully
+1. Add the 2nd case [7] sheet on top with the matte side facing up
+1. Add a nut [1] onto each bolt [2] and tighten
 
