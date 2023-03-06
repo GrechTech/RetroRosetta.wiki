@@ -12,8 +12,6 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 
 [5] 4 x 2 mm white plastic spacers (M2.5 - Unthreaded)
 
-[6] 4 x 1 mm white plastic spacers (M2.5 - Unthreaded)
-
 [7] 2x Case sheet
 
 [8] 1x RetroRosetta case
@@ -44,7 +42,7 @@ PH00 screwdriver
 1. Connect the cables from the LevelShifter PCB [10] to the RetroRosetta PCB [11] [by continuing the appropriate guide](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)
 
 1. Slide the RetroRosetta PCB [11] onto the bolts, with the male pins again facing upwards, routing the cables through the gaps besides and behind the board
-1. Add 2mm spacers [5] onto each bolt
+1. [Optional] Add 1 or 2mm spacers onto each bolt
 1. Add the 25mm white plastic spacer [3] onto each bolt and tighten fully
 1. Route the external cables through the Player 1 and Player 2 holes in the RetroRosetta case
 1. Add the 2nd case [7] sheet on top with the matte side facing up
