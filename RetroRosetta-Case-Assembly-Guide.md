@@ -14,7 +14,7 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 
 [4] 4 x 2mm white plastic spacers (M2.5 - Unthreaded)
 
-[5] 2x case sheet
+[5] 2 x case sheet
 
 [6] RetroRosetta PCB
 
