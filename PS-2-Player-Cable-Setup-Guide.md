@@ -6,6 +6,7 @@
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
    ## **PS1/PS2 Dual Port (2 Players or Multitaps) connection diagram**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/PSX.png)
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PSX_2P.png)
    ## **PS1/PS2 Dual Port (2 Players or Multitaps) connection guide**
 1. Place a jumper cap on row 18
