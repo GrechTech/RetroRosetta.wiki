@@ -1,4 +1,5 @@
 ### **PS Cable assembly**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/PSX.png)
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Cut down the red wire
