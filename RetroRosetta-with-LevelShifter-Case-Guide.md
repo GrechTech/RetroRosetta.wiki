@@ -3,6 +3,8 @@ NOTE: Please be careful with the case shell before fitting, and avoid flexing an
 
 ## **Parts**
 
+![LevelShifter parts list](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LevelShifter/Parts.png?raw=true)
+
 [1] 4 x 25 mm hex white plastic spacers (M2.5 - Threaded)
 
 [2] 4 x 2 mm white plastic spacers (M2.5 - Unthreaded)
