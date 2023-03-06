@@ -40,6 +40,7 @@ PH00 screwdriver
 
 1. Place 4x 60mm bolts [5] on to the table
 1. Place a case sheet [4] on the 4 bolts [5] with textured side facing the heads of the bolts
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Case2/1.jpg)
 1. Add a white 2mm spacer [2] onto each bolt [5]
 1. Add the LevelShifter PCB [10] onto the 4 bolts [5] with atop the spacers [2] and bottom sheet [4], with the male pins facing upwards
 
