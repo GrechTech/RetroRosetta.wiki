@@ -1,5 +1,4 @@
 ### **PS Cable assembly**
-![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/PSX.png)
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
 1. Cut down the red wire
@@ -9,6 +8,7 @@
 ## **PS1/PS2 Single Port (1 Player or Multitap) connection diagram**
 ![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/PSX_1P.png)
 ## **PS1/PS2 Single Port (1 Player or Multitap) connection guide**
+![](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/PSX.png)
 1. Place the jumper caps on rows 2, 8, 13, 14, 15 and 18
 1. If not using a quickswap header, then on row 20, place the jumper cap across the two central pins (20B & 20C) of the row  
 If you are using a quickswap header, then use a jumper wire to connect pin 20B to pin 3A
