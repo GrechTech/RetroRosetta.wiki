@@ -2,25 +2,32 @@
 NOTE: Please be careful with the case shell before fitting, and avoid flexing any parts, including the button tabs, until after the case is fitted to the shell. 
 
 ## **Parts**
+
+[1] 4 x 25 mm hex white plastic spacers (M2.5 - Threaded)
+
+[2] 4 x 2 mm white plastic spacers (M2.5 - Unthreaded)
+
+[3] 4 x 15 mm black plastic spacers (M2.5 - Unthreaded)
+
+[4] 2x Case sheet
+
+[5] 4 x 60 mm bolts (M2.5)
+
+[6] Optional Grouping header
+
+[7] Wires (Female-Female Dupont 2.54mm header jumper wires)
+
 [8] 4 x hex nuts (M2.5)
 
-[1.] 4 x 25 mm hex white plastic spacers (M2.5 - Threaded)
-
-[2.] 4 x 2 mm white plastic spacers (M2.5 - Unthreaded)
-
-[3.] 4 x 15 mm black plastic spacers (M2.5 - Unthreaded)
-
-[4.] 2x Case sheet
-
-[5.] 4 x 60 mm bolts (M2.5)
-
-[12.] 1x RetroRosetta case
-
-[11] 1x LevelShifter case
+[9] RetroRosetta PCB
 
 [10] LevelShifter PCB
 
-[9] RetroRosetta PCB
+[11] 1x LevelShifter case
+
+[12] 1x RetroRosetta case
+
+
 
 ## **Recommended tools**
 PH00 screwdriver
