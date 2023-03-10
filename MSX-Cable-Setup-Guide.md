@@ -59,7 +59,7 @@ NC = No Connection (Leave Disconnected)
    1) Connect D1 (Black / Pin 2 of Player 1) to B2Y on header J2
    1) Connect L1 (Grey / Pin 3 of Player 1) to B3Y on header J2
    1) Connect R1 (Orange / Pin 4 of Player 1) to B4Y on header J2
-   1) Connect Fire1 (Green / Pin 6 of Player 1) to A1Y on header J2
+   1) Connect Fire1 (Green / Pin 6 of Player 1) to A1Y on header J1
    1) Connect Alt1 (White / Pin 7 of Player 1)) to A3Y on header J1
    1) Connect GND (Yellow / Pin 9 of Player 1) to a GND input pin\*\* 
 1. Level Shifter Input wiring [Player 2]
