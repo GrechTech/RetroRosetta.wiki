@@ -23,7 +23,7 @@
    1) Place a jumper cap on B2E on header J2
    1) Place a jumper cap on B3E on header J2
    1) Place a jumper cap on B4E on header J2
-   1) Place a jumper cap on B4A on header J1
+   1) Place a jumper cap on B4A on header J2
 
 ## Cable Pinout (Looking at cable end)
 <img align="right" src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Fami2.png">
@@ -35,13 +35,13 @@
 
 1. Level Shifter Input wiring
    1) Connect GND to a GND input pin\*\* 
-   1) Connect P1-CUP to B2A on header J1
+   1) Connect P1-CUP to B2A on header J2
    1) Connect OUT0 to B1A on header J2
    1) Connect 5V a 5V input pin\*
-   1) Connect P2-CUP to B3A on header J1
-   1) Connect P2-D0 to A2Y on header J2
-   1) Connect P1-D1 to A3Y on header J2
-   1) Connect P2-D1 to A4Y on header J2
+   1) Connect P2-CUP to B3A on header J2
+   1) Connect P2-D0 to A2Y on header J1
+   1) Connect P1-D1 to A3Y on header J1
+   1) Connect P2-D1 to A4Y on header J1
 
 
 1. Output wiring [Level Shifter to RetroRosetta Core]
