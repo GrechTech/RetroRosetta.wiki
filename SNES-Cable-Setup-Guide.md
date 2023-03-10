@@ -28,9 +28,9 @@
    1) Place a jumper cap on B2E on header J2
    1) Place a jumper cap on B3E on header J2
    1) Place a jumper cap on B4E on header J2
-   1) Place a jumper cap on B4A on header J1
-   1) [1 Player Only] Place a jumper cap on A2A on header J3
-   1) [1 Player Only] Place a jumper cap on B3A on header J3
+   1) Place a jumper cap on B4A on header J2
+   1) [1 Player Only] Place a jumper cap on A2A on header J1
+   1) [1 Player Only] Place a jumper cap on B3A on header J2
 
 ## Cable Pinout (Looking at cable end)
 Credit to “Author: User:Ewok” of consolemods.org for the pinout diagram.
@@ -53,15 +53,15 @@ NOTE: For NTSC only setups, the Resistor PCB can be ignored entirely, with all c
 
 1. Level Shifter Input wiring [Player 1]
    1) Connect 5V (Green / Pin 1 of Player 1) to a 5V input pin\*
-   1) Connect Clock1 (Yellow / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J1
+   1) Connect Clock1 (Yellow / Pin 2 of Player 1) to the Resistor PCB, then to B2A on header J2
    1) Connect Latch1 (White / Pin 3 of Player 1) to the Resistor PCB, then to B1A on header J2
-   1) Connect Data1 (Red / Pin 4 of Player 1) to A1Y on header J2
+   1) Connect Data1 (Red / Pin 4 of Player 1) to A1Y on header J1
    1) Connect GND (Black / Pin 7 of Player 1) to a GND input pin\*\* 
 
 1. Level Shifter Input wiring [Player 2]
    1) Connect 5V (Green / Pin 1 of Player 2) to a 5V input pin\*
-   1) Connect Clock2 (Yellow / Pin 2 of Player 2) to the Resistor PCB, then to B3A on header J1
-   1) Connect Data2 (Red / Pin 4 of Player 2) to A2Y on header J2
+   1) Connect Clock2 (Yellow / Pin 2 of Player 2) to the Resistor PCB, then to B3A on header J2
+   1) Connect Data2 (Red / Pin 4 of Player 2) to A2Y on header J1
    1) Connect GND (Black / Pin 7 of Player 2) to a GND input pin\*\* 
 
 1. Output wiring [Level Shifter to RetroRosetta Core]
