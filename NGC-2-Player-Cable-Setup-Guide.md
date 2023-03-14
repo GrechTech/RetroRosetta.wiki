@@ -2,7 +2,7 @@
 ![GameCube Controller Pinout](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/Pinout/NGC.png)
 1. If recycling a cable from a broken controller, or if using an extension cable, cut the cable 10-40cm from the plug.
 1. Strip 3-5 cm of the outer insulation sleeving from the cable
-1. Isolate the inner wires from the cable and strip 5mm from the 5V, GND and Data wires, which are yellow [Pin 3], red [Pin 2] and green [Pin 6] respectively on OEM hardware. Cut down the remaining wires or terminate them with insulated tape
+1. Isolate the inner wires from the cable and strip 5mm from the 5V, GND and Data wires, which are usually white [Pin 1], green [Pin 4] and red [Pin 2] respectively. Cut down the remaining wires or terminate them with insulated tape
 1. Crimp each wire with a female Dupont crimp in line with the 
 [Crimping Guide](https://github.com/GrechTech/RetroRosetta/wiki/Crimping)  
 ## **NGC 2 Player connection diagram**
