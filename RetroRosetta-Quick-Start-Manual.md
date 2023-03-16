@@ -7,7 +7,7 @@
 3. Turn on your console, the power LED (Green) on the RetroRosetta unit should light up, and the status LED (Red) should flash
 4. Put your controller into pairing mode, [for tips follow the pairing guide for your controller below.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual#pairing)
 5. The status LED (Red) will stop flashing when the first controller is paired  
-6. To pair more controllers for 2-4 players, press the Pair button for 3-4 seconds (make sure less than 10) to go into pairing mode again
+6. To pair more controllers for 2-4 players, press the Pair button for 3-5 seconds to go into pairing mode again
 
 ![LED Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/LEDs.png)
 ***
