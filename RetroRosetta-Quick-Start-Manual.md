@@ -14,10 +14,10 @@
 
 # Button Quick Guide
 * Pair (Left Button - Dot):
-	* Short press (outside BT inquiry mode): Disconnect all Bluetooth devices from the adapter.
-	* Short press (BT inquiry mode): Cancel Bluetooth inquiry mode (new pairing).
-	* 3 sec hold: Enable Bluetooth inquiry mode (new pairing).
-	* 10 sec hold: Factory reset the RetroRosetta unit to default configuration and clear BT pairing keys.
+	* Short press < 3 sec (Outside Pairing mode): Disconnect all Bluetooth devices from the adapter.
+	* Short press (When in pairing mode): Cancel pairing.
+	* Button press between > 3 sec and < 6 sec (All LEDs blink slowly): Start pairing mode.
+	* Button press between > 6 sec and < 10 sec (All LEDs blink fast): Factory reset ESP32 to original BlueRetro firmware the device shipped with & reset configuration.
 * Reboot (Right Button - Line): Reboot the RetroRosetta unit.
 
 ![Button Guide](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/BTN.png)
