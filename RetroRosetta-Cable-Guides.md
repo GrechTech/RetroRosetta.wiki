@@ -82,5 +82,4 @@ Power any system via USB to avoid load on the original console power supply (Com
 [1 Player / 2 Player](https://github.com/GrechTech/RetroRosetta/wiki/MSX-Cable-Setup-Guide) 
 
 # Others
-Coming this year: Sinclair +2/+3, PCE / TG16, CD-i, Jaguar, NeoGeo, Supergun / JAMMA *  
 For other supported consoles see [BlueRetro Cable DIY instructions](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-Cables-Build-Instructions)
