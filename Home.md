@@ -1,6 +1,6 @@
 ## Quick Links
-[V2 hardware Home](https://github.com/GrechTech/Rosetta/wiki)  
-[V1 hardware Home](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Hardware))  
+[V2 Receiver Home](https://github.com/GrechTech/Rosetta/wiki)  
+[V1 Receiver Home](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Hardware))  
 
 ## About
 RetroRosetta is two-way universal hardware platform for receiving or transmitting Bluetooth gamepad data to or from retro game consoles and controllers.  
