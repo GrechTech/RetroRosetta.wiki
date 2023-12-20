@@ -10,7 +10,7 @@ For console/system configuration options, including multitap, keyboard, and mous
 ***
 # DIY Assembly
 
-If your unit is not pre-assembled, follow the [Base Assembly Instructions here.](https://github.com/GrechTech/Rosetta/wiki/V2-Case-Assembly-Guide)
+If your unit is not pre-assembled, follow the [Base Assembly Instructions here.](https://github.com/GrechTech/RetroRosetta/wiki/V2-Case-Assembly-Guide)
 
 If your cables are not pre-assembled, or you want to create additional cables for extra players or other consoles, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/Rosetta/wiki/DIY-Cable-assembly-instructions)  
 
