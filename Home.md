@@ -1,8 +1,6 @@
 ## Quick Links
 [Home (V2 Receiver)](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Receiver))  
 [Home (V1 Receiver)](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Receiver))  
-[V2 Connector (Soldered PCB) Assembly Guides](https://github.com/GrechTech/Rosetta/wiki/DIY-Cable-assembly-instructions)  
-[V1 Connector (DIY Crimped wire) Assembly Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
 
 ## About
 RetroRosetta is two-way universal hardware platform for receiving or transmitting Bluetooth gamepad data to or from retro game consoles and controllers.  
