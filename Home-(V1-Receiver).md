@@ -1,6 +1,6 @@
 # Receiver Mode Quick Start
 
-To get started with a RetroRosetta Receiver unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual)
+To get started with a RetroRosetta Receiver unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/V1-Receiver-Quick-Start-Manual)
 
 For enabling **Rumble, Memory Pak support** and detailed information and configuration of the emulated controller type, custom mappings, updating the BlueRetro firmware, ect, see 
 [the Further Configuration section here.](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Further-Configuration)  
