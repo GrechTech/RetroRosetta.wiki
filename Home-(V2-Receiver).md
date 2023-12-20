@@ -16,7 +16,7 @@ If your cables are not pre-assembled, or you want to create additional cables fo
 
 ***
 # More
-[Version History](https://github.com/GrechTech/Rosetta/wiki/Version-History)  
+[Version History](https://github.com/GrechTech/RetroRosetta/wiki/Version-History)  
 
 [Connector Open Schematic Pin Out](https://github.com/GrechTech/Rosetta/blob/main/Images/RR_IO.png)  
 
