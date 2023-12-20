@@ -1,6 +1,1 @@
 # [Home](https://github.com/GrechTech/RetroRosetta/wiki)  
-# [Quick Start Manual](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Quick-Start-Manual)  
-# [Further Configuration](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Further-Configuration)  
-# [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
-# [Case Assembly](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Case-Assembly-Guide)  
-# [Precautions and Warnings](https://github.com/GrechTech/RetroRosetta/wiki/Precautions-and-Warnings)  
