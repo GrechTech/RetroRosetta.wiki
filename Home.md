@@ -1,5 +1,5 @@
 ## Quick Links
-[Home (V2 Receiver)](https://github.com/GrechTech/Rosetta/wiki)  
+[Home (V2 Receiver)](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Receiver))  
 [Home (V1 Receiver)](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Hardware))  
 [V2 Connector (Soldered PCB) Assembly Guides](https://github.com/GrechTech/Rosetta/wiki/DIY-Cable-assembly-instructions)  
 [V1 Connector (DIY Crimped wire) Assembly Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
