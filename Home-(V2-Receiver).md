@@ -1,3 +1,6 @@
+
+# Quick Start
+
 For general use with your Rosetta unit, check the [BlueRetro documentation use here.](https://github.com/darthcloud/BlueRetro/wiki#3---pairing-bluetooth-controller)  
 
 For configuring the unit, including remapping, rumble options and much more, check the [BlueRetro Web Config user manual here.](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-BLE-Web-Config-User-Manual)  
@@ -5,12 +8,14 @@ For configuring the unit, including remapping, rumble options and much more, che
 For console/system configuration options, including multitap, keyboard, and mouse options, see here [BlueRetro System Specific user manual here.](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-System-Specific-User-Manual)  
 
 ***
+# DIY Assembly
 
 If your unit is not pre-assembled, follow the [Base Assembly Instructions here.](https://github.com/GrechTech/Rosetta/wiki/DIY-Base-assembly-instructions)
 
 If your cables are not pre-assembled, or you want to create additional cables for extra players or other consoles, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/Rosetta/wiki/DIY-Cable-assembly-instructions)  
 
 ***
+# More
 [Version History](https://github.com/GrechTech/Rosetta/wiki/Version-History)  
 
 [Connector Open Schematic Pin Out](https://github.com/GrechTech/Rosetta/blob/main/Images/RR_IO.png)  
