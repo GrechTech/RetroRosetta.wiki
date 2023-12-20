@@ -1,6 +1,6 @@
 ## Quick Links
-[Receiver Mode (BlueRetro) Guide](https://github.com/GrechTech/RetroRosetta/wiki/Receiver-Mode-(BlueRetro)-Guide)
-[Transmitter Mode (OpenRetroPad) Guide](https://github.com/GrechTech/RetroRosetta/wiki/Transmitter-Mode-(OpenRetroPad)-Guide)
+[Receiver Mode (BlueRetro) Guide](https://github.com/GrechTech/RetroRosetta/wiki/Receiver-Mode-(BlueRetro)-Guide)  
+[Transmitter Mode (OpenRetroPad) Guide](https://github.com/GrechTech/RetroRosetta/wiki/Transmitter-Mode-(OpenRetroPad)-Guide)  
 [V2 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Receiver))  
 [V1 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Receiver))  
 
