@@ -8,7 +8,7 @@ For enabling **Rumble, Memory Pak support** and detailed information and configu
 ***
 # DIY Assembly
 
-If your unit is not pre-assembled, follow the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Case-Assembly-Guide)
+If your unit is not pre-assembled, follow the case assembly instructions here: [Case Assembly Instructions](https://github.com/GrechTech/RetroRosetta/wiki/V1-2023-Case-Assembly-Guide)
 
 If your unit is not pre-assembled, or you want to create additional cables for extra players or other consoles, follow the appropriate instructions for your intended system here: [Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/RetroRosetta-Cable-Guides)  
 
