@@ -1,7 +1,9 @@
 
 # Receiver Mode Quick Start
 
-For general use with your Rosetta unit, check the [BlueRetro documentation use here.](https://github.com/darthcloud/BlueRetro/wiki#3---pairing-bluetooth-controller)  
+For general use with your RetroRosetta unit, see the [Quick Start section here.](https://github.com/GrechTech/RetroRosetta/wiki/V2-Receiver-Quick-Start-Manual)
+
+[BlueRetro documentation use here.](https://github.com/darthcloud/BlueRetro/wiki#3---pairing-bluetooth-controller)  
 
 For configuring the unit, including remapping, rumble options and much more, check the [BlueRetro Web Config user manual here.](https://github.com/darthcloud/BlueRetro/wiki/BlueRetro-BLE-Web-Config-User-Manual)  
 
