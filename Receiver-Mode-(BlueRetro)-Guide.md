@@ -1,4 +1,3 @@
-# Quick Start
 [V2 Hardware Receiver Quick Start](https://github.com/GrechTech/RetroRosetta/wiki/V2-Receiver-Quick-Start-Manual)  
 [V1 Hardware Receiver Quick Start](https://github.com/GrechTech/RetroRosetta/wiki/V1-Receiver-Quick-Start-Manual)  
 
