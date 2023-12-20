@@ -3,6 +3,7 @@
 [Transmitter Mode (OpenRetroPad) Guide](https://github.com/GrechTech/RetroRosetta/wiki/Transmitter-Mode-(OpenRetroPad)-Guide)  
 [V2 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Hardware))  
 [V1 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Hardware))  
+[DIY Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/Cable-Guides)
 
 ## About
 RetroRosetta is two-way universal hardware platform for receiving or transmitting Bluetooth gamepad data to or from retro game consoles and controllers.  
