@@ -1,5 +1,5 @@
 
-# Quick Start
+# Receiver Mode Quick Start
 
 For general use with your Rosetta unit, check the [BlueRetro documentation use here.](https://github.com/darthcloud/BlueRetro/wiki#3---pairing-bluetooth-controller)  
 
