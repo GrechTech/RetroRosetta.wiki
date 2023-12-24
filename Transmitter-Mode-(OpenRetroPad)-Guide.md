@@ -1,14 +1,17 @@
 OpenRetroPad
 ------------
+Turn various input devices into Bluetooth outputs.
+
 Get the code here: https://github.com/OpenRetroPad/OpenRetroPad (This page is adapted from the source)  
+
+Build using [PlatformIO](https://platformio.org/) using `pio run` or `pio run -e $board-$input-$output` for a specific target/env.  
 
 **To compile for BlueRetro units such as RetroRosetta, use board option "esp32" and output option "out-br".**  
 
-Adapt Bluetooth input devices to various output devices.
+For RetroRosetta V1, use a serial input to program the board with [the pinout shown here.](https://github.com/GrechTech/RetroRosetta/blob/main/Documenation/ExtraProgramming.pdf)  
+For RetroRosetta V2, use the Micro USB input to program the board.  
 
 Currently supported inputs: SNES/NES, Sega Genesis/Megadrive/Atari, Sega Saturn, Playstation (and PS2) Digital and Dual shock, Nintendo 64, Nintendo Gamecube, Nintendo Wii Nunchuck/Wii Classic/SNES+NES Mini
-
-Build using [PlatformIO](https://platformio.org/) using `pio run` or `pio run -e $board-$input-$output` for a specific target/env.
 
 Wiring
 ------
@@ -39,6 +42,6 @@ Wiring
 
 ** Not connected on RR
 
-Ω This is optional and only used for dongle detection [Not yet implemented]. On the microcontroller side, put a 1k resistor between DB-25 pin 9 and VCC (3.3v for ESP32, 5V for Micro). On each controller dongle, put a resistor of the given value between DB-25 pin 9 and GND.
+Ω This is optional and only used for dongle detection, [available to test here](https://github.com/GrechTech/OpenRetroPad-GT/tree/main). On the microcontroller side, put a 1k resistor between DB-25 pin 9 and VCC (3.3v for ESP32). On each controller dongle, put a resistor of the given value between pin 18B and GND.
 
 All connected pins can also function as Digital pins (RR EXT 3 - 6 input only).
