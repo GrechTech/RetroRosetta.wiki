@@ -1,5 +1,5 @@
 ## Quick Links
-[Get RetroRosetta](https://www.tindie.com/products/grechtech/retrorosetta-receiver-universal-blueretro/)
+[Get RetroRosetta](https://www.tindie.com/products/grechtech/retrorosetta-receiver-universal-blueretro/)  
 [Receiver Mode Guide (BlueRetro)](https://github.com/GrechTech/RetroRosetta/wiki/Receiver-Mode-(BlueRetro)-Guide)  
 [Transmitter Mode Guide (OpenRetroPad)](https://github.com/GrechTech/RetroRosetta/wiki/Transmitter-Mode-(OpenRetroPad)-Guide)  
 [V2 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Hardware))  
