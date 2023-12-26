@@ -18,10 +18,10 @@ If your cables are not pre-assembled, or you want to create additional cables fo
 # More
 [Version History](https://github.com/GrechTech/RetroRosetta/wiki/Version-History)  
 
-[Connector Open Schematic Pin Out](https://github.com/GrechTech/Rosetta/blob/main/Images/RR_IO.png)  
+[Connector Open Schematic Pin Out](https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/V2/RR_IO.png)  
 
-<img src="https://github.com/GrechTech/Rosetta/blob/main/Images/GTRR_V4_1B.png" width="800">  
+<img src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/V2/GTRR_V4_1B.png" width="800">  
 
 NOTE: USB port is for programming and debugging only, do not use while the device is powered by a console! Consoles that require USB power will include a Type C female input cable with the console connectors. 
   
-<img src="https://github.com/GrechTech/Rosetta/blob/main/Images/GTRR_V4_2B.png" width="800">
+<img src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/V2//GTRR_V4_2B.png" width="800">
