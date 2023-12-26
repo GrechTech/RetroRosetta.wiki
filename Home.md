@@ -1,10 +1,11 @@
 ## Quick Links
-[Get RetroRosetta](https://www.tindie.com/products/grechtech/retrorosetta-receiver-universal-blueretro/)  
+[Get RetroRosetta (Pre-made or kits)](https://www.tindie.com/products/grechtech/retrorosetta-receiver-universal-blueretro/)  
+[Get RetroRosetta (Open source files)](https://github.com/GrechTech/RetroRosetta/tree/main/HW)  
 [Receiver Mode Guide (BlueRetro)](https://github.com/GrechTech/RetroRosetta/wiki/Receiver-Mode-(BlueRetro)-Guide)  
 [Transmitter Mode Guide (OpenRetroPad)](https://github.com/GrechTech/RetroRosetta/wiki/Transmitter-Mode-(OpenRetroPad)-Guide)  
 [V2 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V2-Hardware))  
 [V1 Hardware Guide](https://github.com/GrechTech/RetroRosetta/wiki/Home-(V1-Hardware))  
-[DIY Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/Cable-Guides)
+[DIY Cable Guides](https://github.com/GrechTech/RetroRosetta/wiki/Cable-Guides)  
 
 ## About
 RetroRosetta is two-way universal hardware platform for receiving or transmitting Bluetooth gamepad data to or from retro game consoles and controllers.  
@@ -17,3 +18,5 @@ All RetroRosetta devices use the same 44-pin [open RetroRosetta interface](https
 
 
 RetroRosetta V2 is the latest version, which uses more off the shelf components and offers a slightly smaller and lighter construction. Version history, including cosmetic case variants [is detailed here.](https://github.com/GrechTech/RetroRosetta/wiki/Version-History)
+
+<a href="https://www.tindie.com/stores/grechtech/?ref=offsite_badges&utm_source=sellers_GrechTech&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>  
