@@ -9,7 +9,7 @@
 5. The status LED (Red) will stop flashing when the first controller is paired  
 6. To pair more controllers for 2-4 players, press the Pair button for 3-5 seconds to go into pairing mode again
 
-<img src="https://github.com/GrechTech/Rosetta/blob/main/Images/GTRR_V4_1B.png" width="800">  
+<img src="https://github.com/GrechTech/RetroRosetta/blob/main/Wiki/V2/GTRR_V4_1B.png" width="800">  
 ***
 
 # Button Quick Guide
