@@ -3,6 +3,7 @@ OpenRetroPad
 Turn various input devices into Bluetooth outputs.
 
 Get the code here: https://github.com/OpenRetroPad/OpenRetroPad (This page is adapted from the source)  
+We have recently committed updates to this codebase to implement support for BlueRetro hardware  
 
 Build using [PlatformIO](https://platformio.org/) using `pio run` or `pio run -e $board-$input-$output` for a specific target/env.  
 
